@@ -1,20 +1,33 @@
+
 [project]
 name = "ai-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "Python engineering and machine learning fundamentals for AI applications"
 readme = "README.md"
-authors = [
-    { name = "Balaji", email = "balajipandre0101-stack" }
-]
 requires-python = ">=3.12"
 dependencies = [
-    "openai>=3.66.0",
-    "pydantic>=2.14.4",
+    "httpx",
+    "numpy",
+    "openai",
+    "pydantic",
+    "pydantic-settings",
+    "scikit-learn",
 ]
 
-[project.scripts]
-ai-lab = "ai_lab:main"
+[dependency-groups]
+dev = [
+    "pre-commit",
+    "pytest",
+    "ruff",
+]
 
-[build-system]
-requires = ["uv_build>=0.13.13,<0.14.0"]
-build-backend = "uv_build"
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

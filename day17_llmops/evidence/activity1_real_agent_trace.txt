@@ -1,0 +1,104 @@
+
+=== AGENT EXECUTION ===
+Step 1: check_ticket
+Observation: Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting
+{
+    "name": "tool.execution",
+    "context": {
+        "trace_id": "0x5543f311c3acfa052303436b5907659e",
+        "span_id": "0x1c2d9c0a359adbc2",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xfd388767d4681bf1",
+    "start_time": "2026-12-13T05:21:37.858068Z",
+    "end_time": "2026-12-13T05:21:37.858597Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "tool.name": "check_ticket",
+        "tool.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "9b417e4e-24b2-4c35-a6ec-8ecd00fa2112",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "agent.execution",
+    "context": {
+        "trace_id": "0x5543f311c3acfa052303436b5907659e",
+        "span_id": "0xfd388767d4681bf1",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xd212f09207f4486b",
+    "start_time": "2026-12-13T05:21:37.858047Z",
+    "end_time": "2026-12-13T05:21:37.858719Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {},
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "9b417e4e-24b2-4c35-a6ec-8ecd00fa2112",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "helpdesk.request",
+    "context": {
+        "trace_id": "0x5543f311c3acfa052303436b5907659e",
+        "span_id": "0xd212f09207f4486b",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T05:21:37.858008Z",
+    "end_time": "2026-12-13T05:21:37.858783Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "request.id": "31ffc4fc-c194-4912-8368-92f53c9c3751",
+        "agent.type": "rule-based-helpdesk",
+        "tool.name": "check_ticket",
+        "request.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "9b417e4e-24b2-4c35-a6ec-8ecd00fa2112",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+
+Final traced response: Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting

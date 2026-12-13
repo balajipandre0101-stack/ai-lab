@@ -1,0 +1,104 @@
+
+[
+  {
+    "id": "Q11",
+    "question": "How should suspected phishing emails be reported?",
+    "reference_answer": "Suspected phishing emails must be reported to the security team.",
+    "expected_source": "email_security.md",
+    "retrieved_source": "email_security_chunk_1",
+    "rag_answer": "According to the policy, suspected phishing emails must be reported to the security team.",
+    "human_label": "PASS",
+    "human_reason": "Correctly identifies the security team as the reporting destination for suspected phishing emails."
+  },
+  {
+    "id": "Q12",
+    "question": "What happens to system access when an employee leaves?",
+    "reference_answer": "System access must be revoked according to the approved offboarding process.",
+    "expected_source": "employee_offboarding.md",
+    "retrieved_source": "employee_offboarding_chunk_1",
+    "rag_answer": "According to the policy, when an employee leaves the company, their system accessmust be revoked according to the approved offboarding process.",
+    "human_label": "PASS",
+    "human_reason": "Correctly explains that system access must be revoked through the approved offboarding process."
+  },
+  {
+    "id": "Q13",
+    "question": "Who confirms the required system access for new employees?",
+    "reference_answer": "Managers are responsible for confirming the required access.",
+    "expected_source": "employee_onboarding.md",
+    "retrieved_source": "employee_onboarding_chunk_1",
+    "rag_answer": "According to the policy, Managers are responsible for confirming required access for new employees.",
+    "human_label": "PASS",
+    "human_reason": "Correctly identifies managers as responsible for confirming new employees' required access."
+  },
+  {
+    "id": "Q14",
+    "question": "How should hardware failures be reported?",
+    "reference_answer": "Employees must raise a service ticket for hardware failures.",
+    "expected_source": "hardware_repair.md",
+    "retrieved_source": "hardware_repair_chunk_1",
+    "rag_answer": "According to the policy, hardware failures should be reported by raising a service ticket.",
+    "human_label": "PASS",
+    "human_reason": "Correctly states that employees should raise a service ticket for hardware failures."
+  },
+  {
+    "id": "Q15",
+    "question": "Can employees repair company devices themselves without authorization?",
+    "reference_answer": "No. Devices should not be opened or repaired by unauthorized personnel.",
+    "expected_source": "hardware_repair.md",
+    "retrieved_source": "hardware_repair_chunk_1",
+    "rag_answer": "I don't know based on the available policies.",
+    "human_label": "FAIL",
+    "human_reason": "The answer does not address the prohibition on unauthorized device repairs, despite retrieving the expected policy."
+  },
+  {
+    "id": "Q16",
+    "question": "How quickly should suspected security incidents be reported?",
+    "reference_answer": "Employees must report suspected security incidents to the IT service desk immediately.",
+    "expected_source": "incident_reporting.md",
+    "retrieved_source": "incident_reporting_chunk_1",
+    "rag_answer": "According to the policy, suspected security incidents should be reported to the IT service desk immediately.",
+    "human_label": "PASS",
+    "human_reason": "Correctly identifies the IT service desk and the requirement to report incidents immediately."
+  },
+  {
+    "id": "Q17",
+    "question": "What information should an incident report contain?",
+    "reference_answer": "Reports should include the affected system and a description of the issue.",
+    "expected_source": "incident_reporting.md",
+    "retrieved_source": "incident_reporting_chunk_1",
+    "rag_answer": "Based on the policy context, the relevant information is as follows:\n\nAccording to the policy, an incident report should include:\n\n* The affected system\n* A description of the issue\n\nThese details are required to be included in the report, as stated in the policy: \"Reports should include the affected system and a description of the issue.\"",
+    "human_label": "PASS",
+    "human_reason": "Correctly includes both the affected system and a description of the issue."
+  },
+  {
+    "id": "Q18",
+    "question": "What should employees do when leaving their workstations?",
+    "reference_answer": "Employees must lock their screens when leaving their workstations.",
+    "expected_source": "laptop_usage.md",
+    "retrieved_source": "employee_offboarding_chunk_1",
+    "rag_answer": "Based on the policy context, I found the following relevant instructions:\n\n\"When an employee leaves the company, their system access must be revoked according to the approved offboarding process.\"\n\nThis instruction implies that employees should follow the approved offboarding process, which is not explicitly stated in the policy context. However, it can be inferred that the approved offboarding process includes revoking system access.\n\nThere is no specific instruction on what employees should do when leaving their workstations. The policy only mentions revoking system access when an employee leaves the company, but it does not provide details on the steps to be taken by the employee.\n\nTherefore, I must respond:\n\nI don't know based on the available policies.",
+    "human_label": "FAIL",
+    "human_reason": "Retrieved an unrelated offboarding policy and failed to provide the required screen-locking instruction."
+  },
+  {
+    "id": "Q19",
+    "question": "Which meeting platforms should employees use for business discussions?",
+    "reference_answer": "Employees should use approved meeting platforms for business discussions.",
+    "expected_source": "meeting_security.md",
+    "retrieved_source": "meeting_security_chunk_1",
+    "rag_answer": "According to the policy, employees should use approved meeting platforms for business discussions. The relevant instruction is:\n\n\"Employees should use approved meeting platforms for business discussions.\"\n\nThere is no specific list of approved meeting platforms provided in the policy context.",
+    "human_label": "PASS",
+    "human_reason": "Correctly states that employees should use approved meeting platforms; it appropriately notes that no specific platform list was provided."
+  },
+  {
+    "id": "Q20",
+    "question": "Can meeting links be shared with unauthorized participants?",
+    "reference_answer": "No. Meeting links must not be shared with unauthorized participants.",
+    "expected_source": "meeting_security.md",
+    "retrieved_source": "meeting_security_chunk_1",
+    "rag_answer": "Based on the policy context, the answer to the user's question is:\n\nNo, meeting links cannot be shared with unauthorized participants.\n\nThis is stated in the policy as follows:\n\n\"Meeting links must not be shared with unauthorized participants.\"\n\nThere are no additional instructions or warnings related to sharing meeting links with unauthorized participants.",
+    "human_label": "PASS",
+    "human_reason": "Correctly states that meeting links must not be shared with unauthorized participants."
+  }
+]
+

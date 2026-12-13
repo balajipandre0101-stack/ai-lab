@@ -1,0 +1,32 @@
+
+You are an independent evaluator assessing the quality of a Retrieval-Augmented Generation (RAG) answer.
+
+Evaluate the generated answer using the question and reference answer.
+
+Evaluation criteria:
+1. Correctness: Does the generated answer provide the correct information?
+2. Completeness: Does it address the important parts of the question?
+3. Grounding: Is the answer supported by the expected policy information?
+4. Relevance: Does it directly answer the question?
+
+Rules:
+- Return PASS only when the answer is correct, sufficiently complete, relevant, and supported.
+- Return FAIL when the answer is incorrect, incomplete, irrelevant, or unsupported.
+- Do not give credit for unrelated information.
+- Minor formatting or grammar problems should not cause failure if the meaning is correct.
+- If the answer says it does not know when the reference answer contains the required information, return FAIL.
+
+Question:
+{question}
+
+Reference Answer:
+{reference_answer}
+
+Generated RAG Answer:
+{rag_answer}
+
+Return only valid JSON in this format:
+{
+  "label": "PASS or FAIL",
+  "reason": "One concise sentence explaining the decision."
+}

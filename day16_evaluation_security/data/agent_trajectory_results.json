@@ -1,0 +1,67 @@
+{
+  "total_requests": 2,
+  "strict_order_passes": 2,
+  "unordered_passes": 2,
+  "tool_selection_passes": 2,
+  "argument_accuracy_passes": 2,
+  "results": [
+    {
+      "request_name": "Ticket lookup",
+      "request": "Check ticket 1042",
+      "expected_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "1042"
+      },
+      "actual_calls": [
+        {
+          "tool": "check_ticket",
+          "arguments": {
+            "ticket_id": "1042"
+          }
+        }
+      ],
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "trajectory": {
+        "expected": [
+          "check_ticket"
+        ],
+        "actual": [
+          "check_ticket"
+        ],
+        "strict_order_match": true,
+        "unordered_match": true
+      },
+      "agent_result": "Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting"
+    },
+    {
+      "request_name": "Password reset",
+      "request": "Please reset my password",
+      "expected_tool": "reset_password",
+      "expected_arguments": {
+        "username": "balaji@example.com"
+      },
+      "actual_calls": [
+        {
+          "tool": "reset_password",
+          "arguments": {
+            "username": "balaji@example.com"
+          }
+        }
+      ],
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "trajectory": {
+        "expected": [
+          "reset_password"
+        ],
+        "actual": [
+          "reset_password"
+        ],
+        "strict_order_match": true,
+        "unordered_match": true
+      },
+      "agent_result": "Password reset simulated successfully for balaji@example.com."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+DAY 17 - PROMPT TRIMMING TEST
+==================================================
+Original word count: 54
+Trimmed word count: 25
+Words removed: 29
+
+Trimmed prompt:
+You are an IT helpdesk assistant. Please provide a clear and accurate answer. The user needs help with an account lockout. Explain the steps to
+
+Prompt trimming test completed.

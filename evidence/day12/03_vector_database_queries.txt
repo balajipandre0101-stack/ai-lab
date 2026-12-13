@@ -1,0 +1,23 @@
+Documents loaded: 20
+Collection name: it_support_policies
+Stored records: 20
+Embedding dimension: 768
+Persistent database: data/day12/chroma_db
+
+Query 1: How can an employee reset a locked account?
+Metadata filter: {'section': 'Account Lockout'}
+Retrieved document: account_lockout
+Retrieved metadata: {'source': 'account_lockout.md', 'section': 'Account Lockout'}
+Distance: 0.5595
+
+Query 2: What should employees do about suspicious emails?
+Metadata filter: {'section': 'Email Security'}
+Retrieved document: email_security
+Retrieved metadata: {'source': 'email_security.md', 'section': 'Email Security'}
+Distance: 0.4815
+
+Query 3: How should employees request system access?
+Metadata filter: {'section': 'Access Requests'}
+Retrieved document: access_request
+Retrieved metadata: {'section': 'Access Requests', 'source': 'access_request.md'}
+Distance: 0.4321

@@ -1,0 +1,18 @@
+
+==================================================
+CHECKING TICKET: 1042
+==================================================
+Agent decision: Check ticket 1042
+Agent response: Here is your ticket information: Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting
+
+Final output:
+Here is your ticket information: Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting
+
+==================================================
+CHECKING TICKET: 9999
+==================================================
+Agent decision: Check ticket 9999
+Agent response: I could not complete the lookup. Error: Ticket 9999 was not found.
+
+Final output:
+I could not complete the lookup. Error: Ticket 9999 was not found.

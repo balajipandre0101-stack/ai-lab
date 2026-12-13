@@ -1,0 +1,102 @@
+{
+    "name": "retrieval",
+    "context": {
+        "trace_id": "0x629bdf5ef89c6c21ca5c8e2c313984ab",
+        "span_id": "0x9307cb95a7351c2f",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf3471d340cc852c8",
+    "start_time": "2026-12-13T04:33:54.936675Z",
+    "end_time": "2026-12-13T04:33:54.936687Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "retrieval.method": "hybrid",
+        "retrieval.documents": 5
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "264a979b-88ee-4e0c-accf-c556cf034539",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "tool.execution",
+    "context": {
+        "trace_id": "0x629bdf5ef89c6c21ca5c8e2c313984ab",
+        "span_id": "0x3154615e8e90aab1",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf3471d340cc852c8",
+    "start_time": "2026-12-13T04:33:54.936822Z",
+    "end_time": "2026-12-13T04:33:54.936830Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "tool.name": "check_ticket",
+        "tool.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "264a979b-88ee-4e0c-accf-c556cf034539",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "helpdesk.request",
+    "context": {
+        "trace_id": "0x629bdf5ef89c6c21ca5c8e2c313984ab",
+        "span_id": "0xf3471d340cc852c8",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T04:33:54.936639Z",
+    "end_time": "2026-12-13T04:33:54.936892Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "agent.type": "helpdesk",
+        "request.id": "day17-test-001",
+        "request.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "264a979b-88ee-4e0c-accf-c556cf034539",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+
+Day 17 tracing smoke test completed.

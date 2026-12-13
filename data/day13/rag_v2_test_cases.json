@@ -1,0 +1,183 @@
+
+[
+  {
+    "id": "Q01",
+    "question": "What are the minimum password requirements?",
+    "relevant_source": "password_policy.md",
+    "reference_answer": "Passwords must contain at least 12 characters. Users should never share passwords."
+  },
+  {
+    "id": "Q02",
+    "question": "What should I do if I think my password has been compromised?",
+    "relevant_source": "password_policy.md",
+    "reference_answer": "Passwords must be changed immediately if compromise is suspected."
+  },
+  {
+    "id": "Q03",
+    "question": "How do employees request access to company systems?",
+    "relevant_source": "access_request.md",
+    "reference_answer": "Employees must submit an access request through the IT service portal. Their manager must approve access before it is granted."
+  },
+  {
+    "id": "Q04",
+    "question": "Who must approve an employee's access request?",
+    "relevant_source": "access_request.md",
+    "reference_answer": "The employee's manager must approve access before it is granted."
+  },
+  {
+    "id": "Q05",
+    "question": "Where should important business files be stored?",
+    "relevant_source": "data_backup.md",
+    "reference_answer": "Important business files must be stored in approved company storage locations. Users should not rely only on local laptop storage."
+  },
+  {
+    "id": "Q06",
+    "question": "Can employees rely only on their laptop for storing business files?",
+    "relevant_source": "data_backup.md",
+    "reference_answer": "No. Important business files must be stored in approved company storage locations, not only on local laptop storage."
+  },
+  {
+    "id": "Q07",
+    "question": "How should confidential company information be shared?",
+    "relevant_source": "data_classification.md",
+    "reference_answer": "Confidential information must only be shared with authorized recipients."
+  },
+  {
+    "id": "Q08",
+    "question": "What should an employee do if a company device is stolen?",
+    "relevant_source": "device_loss.md",
+    "reference_answer": "A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted."
+  },
+  {
+    "id": "Q09",
+    "question": "Who should be notified about a lost company laptop?",
+    "relevant_source": "device_loss.md",
+    "reference_answer": "The IT security team must be notified immediately."
+  },
+  {
+    "id": "Q10",
+    "question": "What should employees avoid when receiving suspicious emails?",
+    "relevant_source": "email_security.md",
+    "reference_answer": "Employees must not open suspicious email attachments or click unknown links."
+  },
+  {
+    "id": "Q11",
+    "question": "How should suspected phishing emails be reported?",
+    "relevant_source": "email_security.md",
+    "reference_answer": "Suspected phishing emails must be reported to the security team."
+  },
+  {
+    "id": "Q12",
+    "question": "What happens to system access when an employee leaves?",
+    "relevant_source": "employee_offboarding.md",
+    "reference_answer": "System access must be revoked according to the approved offboarding process."
+  },
+  {
+    "id": "Q13",
+    "question": "Who confirms the required system access for new employees?",
+    "relevant_source": "employee_onboarding.md",
+    "reference_answer": "Managers are responsible for confirming the required access."
+  },
+  {
+    "id": "Q14",
+    "question": "How should hardware failures be reported?",
+    "relevant_source": "hardware_repair.md",
+    "reference_answer": "Employees must raise a service ticket for hardware failures."
+  },
+  {
+    "id": "Q15",
+    "question": "Can employees repair company devices themselves without authorization?",
+    "relevant_source": "hardware_repair.md",
+    "reference_answer": "No. Devices should not be opened or repaired by unauthorized personnel."
+  },
+  {
+    "id": "Q16",
+    "question": "How quickly should suspected security incidents be reported?",
+    "relevant_source": "incident_reporting.md",
+    "reference_answer": "Employees must report suspected security incidents to the IT service desk immediately."
+  },
+  {
+    "id": "Q17",
+    "question": "What information should an incident report contain?",
+    "relevant_source": "incident_reporting.md",
+    "reference_answer": "Reports should include the affected system and a description of the issue."
+  },
+  {
+    "id": "Q18",
+    "question": "What should employees do when leaving their workstations?",
+    "relevant_source": "laptop_usage.md",
+    "reference_answer": "Employees must lock their screens when leaving their workstations."
+  },
+  {
+    "id": "Q19",
+    "question": "Which meeting platforms should employees use for business discussions?",
+    "relevant_source": "meeting_security.md",
+    "reference_answer": "Employees should use approved meeting platforms for business discussions."
+  },
+  {
+    "id": "Q20",
+    "question": "Can meeting links be shared with unauthorized participants?",
+    "relevant_source": "meeting_security.md",
+    "reference_answer": "No. Meeting links must not be shared with unauthorized participants."
+  },
+  {
+    "id": "Q21",
+    "question": "What should users check first when experiencing network connectivity problems?",
+    "relevant_source": "network_support.md",
+    "reference_answer": "Users should check basic cable and Wi-Fi connections first."
+  },
+  {
+    "id": "Q22",
+    "question": "What details should be included when reporting network problems?",
+    "relevant_source": "network_support.md",
+    "reference_answer": "Reports should include the affected device, location, and error details."
+  },
+  {
+    "id": "Q23",
+    "question": "What should employees do when using public Wi-Fi for sensitive business activities?",
+    "relevant_source": "remote_work.md",
+    "reference_answer": "Public Wi-Fi should not be used for sensitive business activities."
+  },
+  {
+    "id": "Q24",
+    "question": "What network should remote employees use to access internal company systems?",
+    "relevant_source": "vpn_access.md",
+    "reference_answer": "Remote employees must use the approved company VPN to access internal systems."
+  },
+  {
+    "id": "Q25",
+    "question": "Is multi-factor authentication required for VPN connections?",
+    "relevant_source": "vpn_access.md",
+    "reference_answer": "Yes. Multi-factor authentication is required for VPN connections."
+  },
+  {
+    "id": "Q26",
+    "question": "How should employees report printer problems?",
+    "relevant_source": "printer_support.md",
+    "reference_answer": "Printer issues should be reported through the IT service portal."
+  },
+  {
+    "id": "Q27",
+    "question": "What details should be provided when reporting a printer error?",
+    "relevant_source": "printer_support.md",
+    "reference_answer": "Users should include the printer location and a description of the error."
+  },
+  {
+    "id": "Q28",
+    "question": "What information is needed to report a software error?",
+    "relevant_source": "software_support.md",
+    "reference_answer": "Reports should include the application name, error message, and steps to reproduce the problem."
+  },
+  {
+    "id": "Q29",
+    "question": "What approval is required before installing software on company devices?",
+    "relevant_source": "software_installation.md",
+    "reference_answer": "Employees must request approval before installing software. Only approved and licensed software may be installed."
+  },
+  {
+    "id": "Q30",
+    "question": "What information should an IT support request include?",
+    "relevant_source": "service_desk.md",
+    "reference_answer": "Each request should include a clear description, impact, and relevant supporting information."
+  }
+]

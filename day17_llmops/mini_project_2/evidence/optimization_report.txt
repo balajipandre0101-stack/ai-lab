@@ -1,0 +1,89 @@
+DAY 17 - LLMOPS OPTIMIZATION REPORT
+
+1. RESPONSE CACHING
+
+Tested repeated requests using a persistent response cache.
+
+First request:
+Cache status: MISS
+Latency: 4503.15 ms
+
+Second request:
+Cache status: HIT
+Latency: 0 ms
+
+Third request:
+Cache status: HIT
+Latency: 0 ms
+
+Cache hit rate: 66.7%
+
+Result:
+Two repeated requests were served from cache without
+running the LLM generation again.
+
+2. MODEL ROUTING
+
+Implemented model routing:
+- Simple requests: llama3.2:1b
+- Complex requests: llama3.2:3b
+
+The smaller model is assigned to simpler requests,
+while the larger model is assigned to complex requests.
+
+3. PROMPT TRIMMING
+
+Original prompt: 54 words
+Trimmed prompt: 25 words
+Words removed: 29
+Reduction: 53.7%
+
+Note:
+The current implementation uses simple truncation.
+Important context may be removed, so output quality
+must be checked before using it in production.
+
+4. OUTPUT TOKEN LIMIT
+
+Configured Ollama output limit using num_predict=100.
+
+Observed latency:
+Simple request: 14.93 sec -> 9.03 sec
+Complex request: 78.98 sec -> 24.44 sec
+
+Note:
+These are observed test measurements. A token limit
+can shorten or truncate responses.
+
+5. COST ESTIMATION
+
+Estimated workload:
+1000 queries per day
+30 days per month
+30,000 queries per month
+
+Model:
+Local Ollama
+
+External model API cost:
+$0 per query
+
+Note:
+Hardware, electricity and maintenance costs are excluded.
+
+6. LIMITATIONS
+
+- Batching optimization has not been implemented.
+- Measurements are from a local environment.
+- Performance can vary between runs.
+- Langfuse cloud tracing has not been configured.
+- Local OpenTelemetry console tracing was used.
+
+CONCLUSION
+
+Response caching and output-token limits showed
+measurable latency improvements in the tests.
+
+Model routing and prompt trimming were implemented.
+The results are preliminary and should be validated
+with larger test datasets before production use.

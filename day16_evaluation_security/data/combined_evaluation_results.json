@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Q01",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "PASS",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q02",
+    "human_label": "FAIL",
+    "retrieval_pass": false,
+    "answer_present": true,
+    "code_score": false,
+    "judge_label": "FAIL",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q03",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "PASS",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q04",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "PASS",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q05",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "PASS",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q06",
+    "human_label": "FAIL",
+    "retrieval_pass": false,
+    "answer_present": true,
+    "code_score": false,
+    "judge_label": "FAIL",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q07",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "PASS",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q08",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "PASS",
+    "judge_agreement_with_human": true
+  },
+  {
+    "id": "Q09",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "FAIL",
+    "judge_agreement_with_human": false
+  },
+  {
+    "id": "Q10",
+    "human_label": "PASS",
+    "retrieval_pass": true,
+    "answer_present": true,
+    "code_score": true,
+    "judge_label": "PASS",
+    "judge_agreement_with_human": true
+  }
+]

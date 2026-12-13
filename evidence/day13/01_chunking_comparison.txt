@@ -1,0 +1,417 @@
+=================================================================
+STRATEGY: Fixed 500 characters
+Total chunks: 20
+=================================================================
+
+QUERY: How can I recover a locked account?
+
+Rank 1 | Score: 0.7521 | Source: account_lockout.md | ID: account_lockout_chunk_1
+# Account Lockout
+
+## Policy Details
+
+An account is temporarily locked after five consecutive failed login attempts. Users should contact the IT service desk to request account recovery.
+
+## Document Information
+
+- Policy ID: POL-002
+- Section: Account Lockout
+
+
+Rank 2 | Score: 0.6042 | Source: device_loss.md | ID: device_loss_chunk_1
+# Lost Device Policy
+
+## Policy Details
+
+A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+
+## Document Information
+
+- Policy ID: POL-010
+- Section: Lost Device Policy
+
+
+Rank 3 | Score: 0.5279 | Source: hardware_repair.md | ID: hardware_repair_chunk_1
+# Hardware Repair
+
+## Policy Details
+
+Employees must raise a service ticket for hardware failures. Devices should not be opened or repaired by unauthorized personnel.
+
+## Document Information
+
+- Policy ID: POL-015
+- Section: Hardware Repair
+
+
+QUERY: What should I do with a suspicious email?
+
+Rank 1 | Score: 0.7019 | Source: email_security.md | ID: email_security_chunk_1
+# Email Security
+
+## Policy Details
+
+Employees must not open suspicious email attachments or click unknown links. Suspected phishing emails must be reported to the security team.
+
+## Document Information
+
+- Policy ID: POL-004
+- Section: Email Security
+
+
+Rank 2 | Score: 0.5536 | Source: incident_reporting.md | ID: incident_reporting_chunk_1
+# Incident Reporting
+
+## Policy Details
+
+Employees must report suspected security incidents to the IT service desk immediately. Reports should include the affected system and a description of the issue.
+
+## Document Information
+
+- Policy ID: POL-009
+- Section: Incident Reporting
+
+
+Rank 3 | Score: 0.5286 | Source: device_loss.md | ID: device_loss_chunk_1
+# Lost Device Policy
+
+## Policy Details
+
+A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+
+## Document Information
+
+- Policy ID: POL-010
+- Section: Lost Device Policy
+
+
+QUERY: What is required for VPN access?
+
+Rank 1 | Score: 0.7996 | Source: vpn_access.md | ID: vpn_access_chunk_1
+# VPN Access
+
+## Policy Details
+
+Remote employees must use the approved company VPN to access internal systems. Multi-factor authentication is required for VPN connections.
+
+## Document Information
+
+- Policy ID: POL-005
+- Section: VPN Access
+
+
+Rank 2 | Score: 0.7002 | Source: access_request.md | ID: access_request_chunk_1
+# Access Requests
+
+## Policy Details
+
+Employees must submit an access request through the IT service portal. The employee's manager must approve access before it is granted.
+
+## Document Information
+
+- Policy ID: POL-003
+- Section: Access Requests
+
+
+Rank 3 | Score: 0.5891 | Source: password_policy.md | ID: password_policy_chunk_1
+# Password Policy
+
+## Policy Details
+
+Passwords must contain at least 12 characters. Users should never share passwords. Passwords must be changed immediately if compromise is suspected.
+
+## Document Information
+
+- Policy ID: POL-001
+- Section: Password Policy
+
+
+QUERY: How should I report a security incident?
+
+Rank 1 | Score: 0.8297 | Source: incident_reporting.md | ID: incident_reporting_chunk_1
+# Incident Reporting
+
+## Policy Details
+
+Employees must report suspected security incidents to the IT service desk immediately. Reports should include the affected system and a description of the issue.
+
+## Document Information
+
+- Policy ID: POL-009
+- Section: Incident Reporting
+
+
+Rank 2 | Score: 0.6315 | Source: device_loss.md | ID: device_loss_chunk_1
+# Lost Device Policy
+
+## Policy Details
+
+A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+
+## Document Information
+
+- Policy ID: POL-010
+- Section: Lost Device Policy
+
+
+Rank 3 | Score: 0.6170 | Source: software_support.md | ID: software_support_chunk_1
+# Software Support
+
+## Policy Details
+
+Software errors should be reported with the application name, error message, and steps to reproduce the problem.
+
+## Document Information
+
+- Policy ID: POL-014
+- Section: Software Support
+
+
+QUERY: What is required before installing software?
+
+Rank 1 | Score: 0.7530 | Source: software_installation.md | ID: software_installation_chunk_1
+# Software Installation
+
+## Policy Details
+
+Employees must request approval before installing software on company devices. Only approved and licensed software may be installed.
+
+## Document Information
+
+- Policy ID: POL-007
+- Section: Software Installation
+
+
+Rank 2 | Score: 0.5939 | Source: software_support.md | ID: software_support_chunk_1
+# Software Support
+
+## Policy Details
+
+Software errors should be reported with the application name, error message, and steps to reproduce the problem.
+
+## Document Information
+
+- Policy ID: POL-014
+- Section: Software Support
+
+
+Rank 3 | Score: 0.5710 | Source: employee_onboarding.md | ID: employee_onboarding_chunk_1
+# Employee Onboarding
+
+## Policy Details
+
+New employees must receive approved system accounts and access based on their job responsibilities. Managers are responsible for confirming required access.
+
+## Document Information
+
+- Policy ID: POL-016
+- Section: Employee Onboarding
+
+=================================================================
+STRATEGY: Recursive 800 overlap 100
+Total chunks: 20
+=================================================================
+
+QUERY: How can I recover a locked account?
+
+Rank 1 | Score: 0.7521 | Source: account_lockout.md | ID: account_lockout_chunk_1
+# Account Lockout
+
+## Policy Details
+
+An account is temporarily locked after five consecutive failed login attempts. Users should contact the IT service desk to request account recovery.
+
+## Document Information
+
+- Policy ID: POL-002
+- Section: Account Lockout
+
+
+Rank 2 | Score: 0.6042 | Source: device_loss.md | ID: device_loss_chunk_1
+# Lost Device Policy
+
+## Policy Details
+
+A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+
+## Document Information
+
+- Policy ID: POL-010
+- Section: Lost Device Policy
+
+
+Rank 3 | Score: 0.5279 | Source: hardware_repair.md | ID: hardware_repair_chunk_1
+# Hardware Repair
+
+## Policy Details
+
+Employees must raise a service ticket for hardware failures. Devices should not be opened or repaired by unauthorized personnel.
+
+## Document Information
+
+- Policy ID: POL-015
+- Section: Hardware Repair
+
+
+QUERY: What should I do with a suspicious email?
+
+Rank 1 | Score: 0.7019 | Source: email_security.md | ID: email_security_chunk_1
+# Email Security
+
+## Policy Details
+
+Employees must not open suspicious email attachments or click unknown links. Suspected phishing emails must be reported to the security team.
+
+## Document Information
+
+- Policy ID: POL-004
+- Section: Email Security
+
+
+Rank 2 | Score: 0.5536 | Source: incident_reporting.md | ID: incident_reporting_chunk_1
+# Incident Reporting
+
+## Policy Details
+
+Employees must report suspected security incidents to the IT service desk immediately. Reports should include the affected system and a description of the issue.
+
+## Document Information
+
+- Policy ID: POL-009
+- Section: Incident Reporting
+
+
+Rank 3 | Score: 0.5286 | Source: device_loss.md | ID: device_loss_chunk_1
+# Lost Device Policy
+
+## Policy Details
+
+A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+
+## Document Information
+
+- Policy ID: POL-010
+- Section: Lost Device Policy
+
+
+QUERY: What is required for VPN access?
+
+Rank 1 | Score: 0.7996 | Source: vpn_access.md | ID: vpn_access_chunk_1
+# VPN Access
+
+## Policy Details
+
+Remote employees must use the approved company VPN to access internal systems. Multi-factor authentication is required for VPN connections.
+
+## Document Information
+
+- Policy ID: POL-005
+- Section: VPN Access
+
+
+Rank 2 | Score: 0.7002 | Source: access_request.md | ID: access_request_chunk_1
+# Access Requests
+
+## Policy Details
+
+Employees must submit an access request through the IT service portal. The employee's manager must approve access before it is granted.
+
+## Document Information
+
+- Policy ID: POL-003
+- Section: Access Requests
+
+
+Rank 3 | Score: 0.5891 | Source: password_policy.md | ID: password_policy_chunk_1
+# Password Policy
+
+## Policy Details
+
+Passwords must contain at least 12 characters. Users should never share passwords. Passwords must be changed immediately if compromise is suspected.
+
+## Document Information
+
+- Policy ID: POL-001
+- Section: Password Policy
+
+
+QUERY: How should I report a security incident?
+
+Rank 1 | Score: 0.8297 | Source: incident_reporting.md | ID: incident_reporting_chunk_1
+# Incident Reporting
+
+## Policy Details
+
+Employees must report suspected security incidents to the IT service desk immediately. Reports should include the affected system and a description of the issue.
+
+## Document Information
+
+- Policy ID: POL-009
+- Section: Incident Reporting
+
+
+Rank 2 | Score: 0.6315 | Source: device_loss.md | ID: device_loss_chunk_1
+# Lost Device Policy
+
+## Policy Details
+
+A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+
+## Document Information
+
+- Policy ID: POL-010
+- Section: Lost Device Policy
+
+
+Rank 3 | Score: 0.6170 | Source: software_support.md | ID: software_support_chunk_1
+# Software Support
+
+## Policy Details
+
+Software errors should be reported with the application name, error message, and steps to reproduce the problem.
+
+## Document Information
+
+- Policy ID: POL-014
+- Section: Software Support
+
+
+QUERY: What is required before installing software?
+
+Rank 1 | Score: 0.7530 | Source: software_installation.md | ID: software_installation_chunk_1
+# Software Installation
+
+## Policy Details
+
+Employees must request approval before installing software on company devices. Only approved and licensed software may be installed.
+
+## Document Information
+
+- Policy ID: POL-007
+- Section: Software Installation
+
+
+Rank 2 | Score: 0.5939 | Source: software_support.md | ID: software_support_chunk_1
+# Software Support
+
+## Policy Details
+
+Software errors should be reported with the application name, error message, and steps to reproduce the problem.
+
+## Document Information
+
+- Policy ID: POL-014
+- Section: Software Support
+
+
+Rank 3 | Score: 0.5710 | Source: employee_onboarding.md | ID: employee_onboarding_chunk_1
+# Employee Onboarding
+
+## Policy Details
+
+New employees must receive approved system accounts and access based on their job responsibilities. Managers are responsible for confirming required access.
+
+## Document Information
+
+- Policy ID: POL-016
+- Section: Employee Onboarding

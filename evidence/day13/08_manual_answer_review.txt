@@ -1,0 +1,32 @@
+DAY 13 MINI-PROJECT 1
+MANUAL ANSWER COMPLETENESS REVIEW
+============================================================
+
+Evaluation basis:
+Generated answers were compared against the original policy
+documents and the 30 reference answers.
+
+RAG V1:
+Complete answers: 20/30
+Incomplete or incorrect answers: 10/30
+Manual completeness: 66.7%
+
+RAG V2:
+Complete answers: 25/30
+Incomplete or incorrect answers: 5/30
+Manual completeness: 83.3%
+
+RAG V2 incomplete answers:
+Q01 - Missing password-sharing restriction.
+Q03 - Missing manager approval requirement.
+Q05 - Missing warning against relying only on local storage.
+Q08 - Missing purpose of restricting access after device loss.
+Q29 - Missing approved and licensed software restriction.
+
+Conclusion:
+RAG v2 demonstrates better answer completeness than RAG v1
+in this initial manual review. However, five answers still
+omit relevant policy instructions and require improvement.
+
+This is a manual assessment, not an independent evaluation.
+============================================================

@@ -1,0 +1,6 @@
+Total texts: 3
+Total embeddings: 3
+Embedding dimension: 768
+Cache file: evidence/day12/embedding_cache.json
+Second run embeddings: 3
+Cache reused: True

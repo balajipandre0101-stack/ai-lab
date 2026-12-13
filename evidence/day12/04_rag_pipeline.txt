@@ -1,0 +1,3 @@
+According to the policy, to reset a locked account, users should contact the IT service desk to request account recovery.
+
+Source: account_lockout

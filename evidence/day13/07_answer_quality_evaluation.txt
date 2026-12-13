@@ -1,0 +1,592 @@
+DAY 13 MINI-PROJECT 1
+RAG V1 VS RAG V2 ANSWER QUALITY EVALUATION
+=================================================================
+Total questions: 30
+LLM model: llama3.2:3b
+Generation temperature: 0
+
+EVALUATION METHOD
+-----------------------------------------------------------------
+Reference-answer lexical coverage:
+Matched reference words / total reference words.
+This is a lexical proxy, not a semantic correctness score.
+Generated answers must also be manually reviewed.
+
+AVERAGE RESULTS
+-----------------------------------------------------------------
+V1 average reference coverage: 0.787
+V2 average reference coverage: 0.852
+V1 average answer latency: 7.018s
+V2 average retrieval latency: 0.189s
+V2 average generation latency: 5.643s
+V2 average total latency: 5.832s
+
+INDIVIDUAL ANSWER RESULTS
+-----------------------------------------------------------------
+
+Q01: What are the minimum password requirements?
+Reference: Passwords must contain at least 12 characters. Users should never share passwords.
+V1 answer: According to the policy, the minimum password requirements are:
+
+Passwords must contain at least 12 characters.
+V1 coverage: 0.667
+V1 latency: 15.459s
+V2 source: password_policy.md
+V2 answer: According to the policy, the minimum password requirements are:
+
+Passwords must contain at least 12 characters.
+V2 coverage: 0.667
+V2 retrieval latency: 0.128s
+V2 generation latency: 3.161s
+V2 total latency: 3.289s
+-----------------------------------------------------------------
+
+Q02: What should I do if I think my password has been compromised?
+Reference: Passwords must be changed immediately if compromise is suspected.
+V1 answer: I don't know based on the available policies.
+V1 coverage: 0.000
+V1 latency: 2.799s
+V2 source: password_policy.md
+V2 answer: Based on the provided policy context, if you think your password has been compromised, you should:
+
+* Change your password immediately.
+
+This is stated in the policy as: "Passwords must be changed immediately if compromise is suspected."
+V2 coverage: 1.000
+V2 retrieval latency: 0.117s
+V2 generation latency: 5.005s
+V2 total latency: 5.121s
+-----------------------------------------------------------------
+
+Q03: How do employees request access to company systems?
+Reference: Employees must submit an access request through the IT service portal. Their manager must approve access before it is granted.
+V1 answer: According to the policy, employees must submit an access request through the IT service portal.
+V1 coverage: 0.700
+V1 latency: 3.254s
+V2 source: access_request.md
+V2 answer: According to the policy, employees must submit an access request through the IT service portal.
+V2 coverage: 0.700
+V2 retrieval latency: 0.099s
+V2 generation latency: 3.043s
+V2 total latency: 3.142s
+-----------------------------------------------------------------
+
+Q04: Who must approve an employee's access request?
+Reference: The employee's manager must approve access before it is granted.
+V1 answer: According to the policy, the employee's manager must approve access before it is granted.
+V1 coverage: 1.000
+V1 latency: 3.182s
+V2 source: access_request.md
+V2 answer: According to the policy, the relevant instruction is:
+
+"The employee's manager must approve access before it is granted."
+
+This is stated in the "Access Requests" section of the policy, specifically under the "Policy Details" section.
+V2 coverage: 1.000
+V2 retrieval latency: 0.414s
+V2 generation latency: 6.219s
+V2 total latency: 6.633s
+-----------------------------------------------------------------
+
+Q05: Where should important business files be stored?
+Reference: Important business files must be stored in approved company storage locations. Users should not rely only on local laptop storage.
+V1 answer: According to the policy, important business files should be stored in approved company storage locations.
+V1 coverage: 0.600
+V1 latency: 4.068s
+V2 source: data_backup.md
+V2 answer: According to the policy, important business files should be stored in approved company storage locations.
+V2 coverage: 0.600
+V2 retrieval latency: 0.155s
+V2 generation latency: 3.729s
+V2 total latency: 3.884s
+-----------------------------------------------------------------
+
+Q06: Can employees rely only on their laptop for storing business files?
+Reference: No. Important business files must be stored in approved company storage locations, not only on local laptop storage.
+V1 answer: Based on the policy context, I found the following relevant sentences:
+
+"Company laptops are intended primarily for business activities."
+
+"Employees must lock their screens when leaving their workstations."
+
+There is no specific instruction or sentence that directly addresses whether employees can rely only on their laptop for storing business files. However, it is implied that company laptops are intended for business activities, which may suggest that employees should use these laptops for storing business files.
+
+Additionally, the policy does not provide specific guidance on data storage or file management. Therefore, I must respond:
+
+I don't know based on the available policies.
+V1 coverage: 0.611
+V1 latency: 13.530s
+V2 source: data_backup.md
+V2 answer: No, employees should not rely only on their laptop for storing business files. According to the policy, "Users should not rely only on local laptop storage."
+V2 coverage: 0.556
+V2 retrieval latency: 0.163s
+V2 generation latency: 5.104s
+V2 total latency: 5.267s
+-----------------------------------------------------------------
+
+Q07: How should confidential company information be shared?
+Reference: Confidential information must only be shared with authorized recipients.
+V1 answer: According to the policy, confidential company information must be shared with authorized recipients only. 
+
+Additionally, the policy states that confidential information must be handled according to its classification, and company information must be handled according to its classification as well.
+V1 coverage: 1.000
+V1 latency: 6.518s
+V2 source: data_classification.md
+V2 answer: According to policy, confidential company information must only be shared with authorized recipients.
+V2 coverage: 1.000
+V2 retrieval latency: 0.150s
+V2 generation latency: 3.499s
+V2 total latency: 3.648s
+-----------------------------------------------------------------
+
+Q08: What should an employee do if a company device is stolen?
+Reference: A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+V1 answer: Based on the policy context, here is the answer to the user's question:
+
+According to the Lost Device Policy (Section: Lost Device Policy, Policy ID: POL-010), if a company device is stolen, the employee should report it immediately to the IT security team.
+V1 coverage: 0.524
+V1 latency: 7.714s
+V2 source: device_loss.md
+V2 answer: Based on the policy context, here is the answer to the user's question:
+
+According to the Lost Device Policy (POL-010, Section: Lost Device Policy), if a company device is stolen, the employee should report it immediately to the IT security team.
+V2 coverage: 0.524
+V2 retrieval latency: 0.169s
+V2 generation latency: 7.138s
+V2 total latency: 7.308s
+-----------------------------------------------------------------
+
+Q09: Who should be notified about a lost company laptop?
+Reference: The IT security team must be notified immediately.
+V1 answer: Based on the policy context, the relevant instruction is:
+
+"A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted."
+
+This instruction indicates that the IT security team should be notified about a lost company device, but it does not specifically mention who should be notified.
+V1 coverage: 1.000
+V1 latency: 6.431s
+V2 source: device_loss.md
+V2 answer: According to the policy context, the relevant instruction is:
+
+"A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted."
+
+This instruction does not specifically mention who should be notified about a lost company laptop, but it does state that the report should be made to the IT security team.
+V2 coverage: 1.000
+V2 retrieval latency: 0.161s
+V2 generation latency: 6.967s
+V2 total latency: 7.128s
+-----------------------------------------------------------------
+
+Q10: What should employees avoid when receiving suspicious emails?
+Reference: Employees must not open suspicious email attachments or click unknown links.
+V1 answer: Based on the policy context, here is the answer to the user's question:
+
+Employees must avoid opening suspicious email attachments or clicking on unknown links.
+V1 coverage: 0.727
+V1 latency: 5.329s
+V2 source: email_security.md
+V2 answer: Based on the policy context, employees should avoid:
+
+* Opening suspicious email attachments
+* Clicking on unknown links
+
+Additionally, if an employee receives a suspected phishing email, they must:
+
+* Report it to the security team.
+V2 coverage: 0.636
+V2 retrieval latency: 0.155s
+V2 generation latency: 6.500s
+V2 total latency: 6.655s
+-----------------------------------------------------------------
+
+Q11: How should suspected phishing emails be reported?
+Reference: Suspected phishing emails must be reported to the security team.
+V1 answer: According to the policy, suspected phishing emails must be reported to the security team.
+V1 coverage: 1.000
+V1 latency: 4.034s
+V2 source: email_security.md
+V2 answer: According to the policy, suspected phishing emails must be reported to the security team.
+V2 coverage: 1.000
+V2 retrieval latency: 0.315s
+V2 generation latency: 3.694s
+V2 total latency: 4.009s
+-----------------------------------------------------------------
+
+Q12: What happens to system access when an employee leaves?
+Reference: System access must be revoked according to the approved offboarding process.
+V1 answer: According to the policy, when an employee leaves the company, their system access must be revoked according to the approved offboarding process.
+
+Relevant instruction:
+"When an employee leaves the company, their system access must be revoked according to the approved offboarding process."
+V1 coverage: 1.000
+V1 latency: 7.262s
+V2 source: employee_offboarding.md
+V2 answer: According to the policy, when an employee leaves the company, their system access must be revoked according to the approved offboarding process.
+
+Relevant instruction:
+- When an employee leaves the company, their system access must be revoked according to the approved offboarding process.
+
+Note: There is no additional information provided in the policy context regarding the specific steps or procedures for revoking system access.
+V2 coverage: 1.000
+V2 retrieval latency: 0.477s
+V2 generation latency: 9.263s
+V2 total latency: 9.740s
+-----------------------------------------------------------------
+
+Q13: Who confirms the required system access for new employees?
+Reference: Managers are responsible for confirming the required access.
+V1 answer: According to the policy, Managers are responsible for confirming required access for new employees.
+V1 coverage: 1.000
+V1 latency: 4.044s
+V2 source: employee_onboarding.md
+V2 answer: According to the policy, managers are responsible for confirming the required system access for new employees.
+V2 coverage: 1.000
+V2 retrieval latency: 0.151s
+V2 generation latency: 3.873s
+V2 total latency: 4.025s
+-----------------------------------------------------------------
+
+Q14: How should hardware failures be reported?
+Reference: Employees must raise a service ticket for hardware failures.
+V1 answer: According to the policy, hardware failures should be reported by raising a service ticket.
+V1 coverage: 0.556
+V1 latency: 3.835s
+V2 source: hardware_repair.md
+V2 answer: According to the policy, hardware failures should be reported by raising a service ticket. 
+
+Additionally, it is stated that devices should not be opened or repaired by unauthorized personnel.
+V2 coverage: 0.556
+V2 retrieval latency: 0.143s
+V2 generation latency: 5.080s
+V2 total latency: 5.223s
+-----------------------------------------------------------------
+
+Q15: Can employees repair company devices themselves without authorization?
+Reference: No. Devices should not be opened or repaired by unauthorized personnel.
+V1 answer: I don't know based on the available policies.
+V1 coverage: 0.000
+V1 latency: 3.345s
+V2 source: hardware_repair.md
+V2 answer: No, employees cannot repair company devices themselves without authorization.
+
+According to the policy, "Devices should not be opened or repaired by unauthorized personnel." This sentence explicitly states that unauthorized personnel, including employees, should not perform repairs on company devices.
+
+Additionally, the policy requires employees to "raise a service ticket for hardware failures." This implies that employees should report hardware failures to the designated authorities, rather than attempting to repair the devices themselves.
+
+Therefore, employees must obtain prior authorization before performing any repairs on company devices, and they should not attempt to repair devices without proper authorization.
+V2 coverage: 1.000
+V2 retrieval latency: 0.144s
+V2 generation latency: 12.628s
+V2 total latency: 12.772s
+-----------------------------------------------------------------
+
+Q16: How quickly should suspected security incidents be reported?
+Reference: Employees must report suspected security incidents to the IT service desk immediately.
+V1 answer: According to the policy, suspected security incidents should be reported to the IT service desk immediately.
+V1 coverage: 0.750
+V1 latency: 4.072s
+V2 source: incident_reporting.md
+V2 answer: According to the policy, suspected security incidents should be reported to the IT service desk "immediately".
+V2 coverage: 0.750
+V2 retrieval latency: 0.148s
+V2 generation latency: 4.033s
+V2 total latency: 4.181s
+-----------------------------------------------------------------
+
+Q17: What information should an incident report contain?
+Reference: Reports should include the affected system and a description of the issue.
+V1 answer: According to the policy, an incident report should contain the following information:
+
+* The affected system
+* A description of the issue
+
+These details are required to be included in the report, as stated in the policy: "Reports should include the affected system and a description of the issue."
+V1 coverage: 1.000
+V1 latency: 7.903s
+V2 source: incident_reporting.md
+V2 answer: According to the policy, an incident report should contain the following information:
+
+* The affected system
+* A description of the issue
+
+These details should be included in the report submitted to the IT service desk immediately.
+V2 coverage: 0.750
+V2 retrieval latency: 0.146s
+V2 generation latency: 6.123s
+V2 total latency: 6.270s
+-----------------------------------------------------------------
+
+Q18: What should employees do when leaving their workstations?
+Reference: Employees must lock their screens when leaving their workstations.
+V1 answer: Based on the policy context, I found the following relevant instructions:
+
+"When an employee leaves the company, their system access must be revoked according to the approved offboarding process."
+
+This instruction implies that employees should follow the approved offboarding process, which is not explicitly stated in the policy context. However, it can be inferred that the approved offboarding process includes revoking system access.
+
+There is no specific instruction on what employees should do when leaving their workstations. The policy only mentions revoking system access when an employee leaves the company, but it does not provide details on the steps to be taken by the employee.
+
+Therefore, I must respond:
+
+I don't know based on the available policies.
+V1 coverage: 0.778
+V1 latency: 15.466s
+V2 source: laptop_usage.md
+V2 answer: Based on the policy context, the relevant instruction for employees when leaving their workstations is:
+
+"Employees must lock their screens when leaving their workstations."
+
+This instruction is stated in the "Laptop Usage" policy context, under the "Policy Details" section.
+V2 coverage: 1.000
+V2 retrieval latency: 0.153s
+V2 generation latency: 6.816s
+V2 total latency: 6.969s
+-----------------------------------------------------------------
+
+Q19: Which meeting platforms should employees use for business discussions?
+Reference: Employees should use approved meeting platforms for business discussions.
+V1 answer: According to the policy, employees should use approved meeting platforms for business discussions. The relevant instruction is:
+
+"Employees should use approved meeting platforms for business discussions."
+
+There is no specific list of approved meeting platforms provided in the policy context.
+V1 coverage: 1.000
+V1 latency: 6.673s
+V2 source: meeting_security.md
+V2 answer: According to the policy, employees should use "approved meeting platforms" for business discussions.
+V2 coverage: 1.000
+V2 retrieval latency: 0.324s
+V2 generation latency: 3.661s
+V2 total latency: 3.985s
+-----------------------------------------------------------------
+
+Q20: Can meeting links be shared with unauthorized participants?
+Reference: No. Meeting links must not be shared with unauthorized participants.
+V1 answer: Based on the policy context, the answer to the user's question is:
+
+No, meeting links cannot be shared with unauthorized participants.
+
+This is stated in the policy as follows:
+
+"Meeting links must not be shared with unauthorized participants."
+
+There are no additional instructions or warnings related to sharing meeting links with unauthorized participants.
+V1 coverage: 1.000
+V1 latency: 8.119s
+V2 source: meeting_security.md
+V2 answer: Based on the policy context, the answer to the user's question is:
+
+No, meeting links cannot be shared with unauthorized participants, as stated in the policy: "Meeting links must not be shared with unauthorized participants."
+V2 coverage: 1.000
+V2 retrieval latency: 0.154s
+V2 generation latency: 6.098s
+V2 total latency: 6.251s
+-----------------------------------------------------------------
+
+Q21: What should users check first when experiencing network connectivity problems?
+Reference: Users should check basic cable and Wi-Fi connections first.
+V1 answer: Based on the policy context, the relevant instruction is:
+
+"Users should check basic cable and Wi-Fi connections first."
+
+This is the only instruction provided in the policy that addresses the user's question.
+V1 coverage: 1.000
+V1 latency: 6.208s
+V2 source: network_support.md
+V2 answer: According to the policy, users should check basic cable and Wi-Fi connections first when experiencing network connectivity problems.
+V2 coverage: 1.000
+V2 retrieval latency: 0.160s
+V2 generation latency: 4.227s
+V2 total latency: 4.386s
+-----------------------------------------------------------------
+
+Q22: What details should be included when reporting network problems?
+Reference: Reports should include the affected device, location, and error details.
+V1 answer: Based on the policy context, the relevant instructions for reporting network problems are:
+
+"Network connectivity issues should be reported with the affected device, location, and error details."
+
+Additionally, the policy suggests that users should also check basic cable and Wi-Fi connections first, but this is not a requirement for reporting network problems.
+
+Therefore, the required details to include when reporting network problems are:
+
+* Affected device
+* Location
+* Error details
+V1 coverage: 0.900
+V1 latency: 10.712s
+V2 source: network_support.md
+V2 answer: Based on the provided policy context, the relevant instructions for reporting network problems are:
+
+"Network connectivity issues should be reported with the affected device, location, and error details. Users should check basic cable and Wi-Fi connections first."
+
+These instructions outline the required details for reporting network problems and also include a reminder to check basic connections before reporting an issue.
+V2 coverage: 0.900
+V2 retrieval latency: 0.148s
+V2 generation latency: 8.679s
+V2 total latency: 8.827s
+-----------------------------------------------------------------
+
+Q23: What should employees do when using public Wi-Fi for sensitive business activities?
+Reference: Public Wi-Fi should not be used for sensitive business activities.
+V1 answer: Based on the policy context, the relevant instruction is:
+
+"Public Wi-Fi should not be used for sensitive business activities."
+
+There is no specific instruction on what employees should do when using public Wi-Fi for sensitive business activities. However, it is implied that employees should not use public Wi-Fi for such activities.
+
+No additional instruction or action is required.
+V1 coverage: 1.000
+V1 latency: 8.988s
+V2 source: remote_work.md
+V2 answer: Based on the provided policy context, the relevant instruction for employees using public Wi-Fi for sensitive business activities is:
+
+"Public Wi-Fi should not be used for sensitive business activities."
+
+There is no additional instruction or guidance provided in the policy context for what employees should do instead.
+V2 coverage: 1.000
+V2 retrieval latency: 0.246s
+V2 generation latency: 7.368s
+V2 total latency: 7.615s
+-----------------------------------------------------------------
+
+Q24: What network should remote employees use to access internal company systems?
+Reference: Remote employees must use the approved company VPN to access internal systems.
+V1 answer: Based on the provided policy context, the relevant instruction is:
+
+"Employees working remotely must use secure networks and follow company security requirements."
+
+This instruction implies that remote employees should use a secure network to access internal company systems. However, the policy does not specify which type of secure network to use.
+
+Additionally, the policy states:
+
+"Public Wi-Fi should not be used for sensitive business activities."
+
+This instruction suggests that remote employees should avoid using public Wi-Fi for accessing internal company systems, but it does not provide an alternative solution.
+
+Therefore, the answer is:
+
+Remote employees should use a secure network provided by the company, but the specific type of network is not specified in the policy.
+V1 coverage: 0.833
+V1 latency: 13.472s
+V2 source: vpn_access.md
+V2 answer: According to the policy, remote employees must use the "approved company VPN" to access internal systems.
+V2 coverage: 1.000
+V2 retrieval latency: 0.157s
+V2 generation latency: 4.026s
+V2 total latency: 4.183s
+-----------------------------------------------------------------
+
+Q25: Is multi-factor authentication required for VPN connections?
+Reference: Yes. Multi-factor authentication is required for VPN connections.
+V1 answer: Yes, multi-factor authentication is required for VPN connections, as stated in the policy: "Multi-factor authentication is required for VPN connections."
+V1 coverage: 1.000
+V1 latency: 4.950s
+V2 source: vpn_access.md
+V2 answer: Yes, multi-factor authentication is required for VPN connections, as stated in the policy: "Multi-factor authentication is required for VPN connections."
+V2 coverage: 1.000
+V2 retrieval latency: 0.157s
+V2 generation latency: 4.527s
+V2 total latency: 4.684s
+-----------------------------------------------------------------
+
+Q26: How should employees report printer problems?
+Reference: Printer issues should be reported through the IT service portal.
+V1 answer: According to the policy, employees should report printer problems through the IT service portal. The relevant instruction is:
+
+"Printer issues should be reported through the IT service portal. Users should include the printer location and a description of the error."
+
+This instruction is found in the policy details section, and it is the only relevant instruction for reporting printer problems.
+V1 coverage: 1.000
+V1 latency: 8.437s
+V2 source: printer_support.md
+V2 answer: According to the policy, employees should report printer problems by using the IT service portal. Specifically, users should include the printer location and a description of the error in their report.
+V2 coverage: 0.600
+V2 retrieval latency: 0.147s
+V2 generation latency: 5.242s
+V2 total latency: 5.389s
+-----------------------------------------------------------------
+
+Q27: What details should be provided when reporting a printer error?
+Reference: Users should include the printer location and a description of the error.
+V1 answer: Based on the policy context, the relevant instructions for reporting a printer error are:
+
+"Printer issues should be reported through the IT service portal. Users should include the printer location and a description of the error."
+
+These are the only instructions provided in the policy context regarding what details should be included when reporting a printer error.
+V1 coverage: 1.000
+V1 latency: 6.735s
+V2 source: printer_support.md
+V2 answer: Based on the provided policy context, the relevant instructions for reporting a printer error are:
+
+"Printer issues should be reported through the IT service portal. Users should include the printer location and a description of the error."
+V2 coverage: 1.000
+V2 retrieval latency: 0.157s
+V2 generation latency: 4.827s
+V2 total latency: 4.985s
+-----------------------------------------------------------------
+
+Q28: What information is needed to report a software error?
+Reference: Reports should include the application name, error message, and steps to reproduce the problem.
+V1 answer: To report a software error, the following information is required:
+
+* Application name
+* Error message
+* Steps to reproduce the problem
+
+These details should be provided when reporting a software error.
+V1 coverage: 0.786
+V1 latency: 6.299s
+V2 source: software_support.md
+V2 answer: To report a software error, the following information is required:
+
+* Application name
+* Error message
+* Steps to reproduce the problem
+
+These details should be provided when reporting a software error.
+V2 coverage: 0.786
+V2 retrieval latency: 0.247s
+V2 generation latency: 5.686s
+V2 total latency: 5.933s
+-----------------------------------------------------------------
+
+Q29: What approval is required before installing software on company devices?
+Reference: Employees must request approval before installing software. Only approved and licensed software may be installed.
+V1 answer: According to the policy, approval is required from the management before installing software on company devices.
+V1 coverage: 0.333
+V1 latency: 4.312s
+V2 source: software_installation.md
+V2 answer: According to the policy, employees must request approval before installing software on company devices.
+V2 coverage: 0.533
+V2 retrieval latency: 0.244s
+V2 generation latency: 3.650s
+V2 total latency: 3.894s
+-----------------------------------------------------------------
+
+Q30: What information should an IT support request include?
+Reference: Each request should include a clear description, impact, and relevant supporting information.
+V1 answer: Based on the policy context, the relevant information is as follows:
+
+According to the policy, an IT support request should include:
+
+* A clear description
+* Impact
+* Relevant supporting information
+
+These details should be provided when raising an IT support request through the service portal.
+V1 coverage: 0.833
+V1 latency: 7.397s
+V2 source: service_desk.md
+V2 answer: Based on the policy context, an IT support request should include the following information:
+
+* A clear description
+* Impact
+* Relevant supporting information
+
+These details should be provided when raising an IT support request through the service portal, as stated in the policy: "Employees should raise IT support requests through the service portal. Each request should include a clear description, impact, and relevant supporting information."
+V2 coverage: 1.000
+V2 retrieval latency: 0.144s
+V2 generation latency: 9.427s
+V2 total latency: 9.571s
+-----------------------------------------------------------------

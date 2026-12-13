@@ -1,0 +1,81 @@
+DAY 13 - ACTIVITY 3: RETRIEVAL EVALUATION
+============================================================
+
+Objective:
+Calculate Precision@5 and Recall@5 manually for five test
+questions using known relevant source documents and actual
+top-five retrieval results.
+
+FORMULAS
+------------------------------------------------------------
+Precision@5 = Relevant documents in top 5 / 5
+
+Recall@5 = Relevant documents in top 5 / Total relevant documents
+
+For this evaluation, each question has one known relevant
+source document.
+
+MANUAL CALCULATIONS
+------------------------------------------------------------
+
+1. Query: How can I recover a locked account?
+   Relevant source: account_lockout.md
+   Relevant source rank: 1
+   Precision@5 = 1/5 = 0.20
+   Recall@5 = 1/1 = 1.00
+
+2. Query: What should I do with a suspicious email?
+   Relevant source: email_security.md
+   Relevant source rank: 1
+   Precision@5 = 1/5 = 0.20
+   Recall@5 = 1/1 = 1.00
+
+3. Query: What is required for VPN access?
+   Relevant source: vpn_access.md
+   Relevant source rank: 1
+   Precision@5 = 1/5 = 0.20
+   Recall@5 = 1/1 = 1.00
+
+4. Query: How should I report a security incident?
+   Relevant source: incident_reporting.md
+   Relevant source rank: 1
+   Precision@5 = 1/5 = 0.20
+   Recall@5 = 1/1 = 1.00
+
+5. Query: What is required before installing software?
+   Relevant source: software_installation.md
+   Relevant source rank: 1
+   Precision@5 = 1/5 = 0.20
+   Recall@5 = 1/1 = 1.00
+
+RESULTS SUMMARY
+------------------------------------------------------------
+Number of test questions: 5
+Average Precision@5: 0.20 (20%)
+Average Recall@5: 1.00 (100%)
+
+All five expected source documents appeared at Rank 1
+in the RRF + Cross-Encoder Reranker results.
+
+The Vector, BM25 and RRF methods also retrieved all five
+expected documents at Rank 1.
+
+INTERPRETATION
+------------------------------------------------------------
+Recall@5 of 100% indicates that all labelled relevant
+documents were retrieved within the top five results.
+
+Precision@5 of 20% indicates that one out of the five
+retrieved documents was labelled relevant for each query.
+
+Evaluation limitation:
+Only one relevant source document was labelled per question.
+Additional relevant documents were not included in the
+ground-truth labels.
+
+Evidence source:
+evidence/day13/02_hybrid_reranking_comparison.txt
+
+============================================================
+END OF ACTIVITY 3
+============================================================

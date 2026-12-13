@@ -1,0 +1,13 @@
+DAY 17 - MONTHLY LLM COST ESTIMATION
+==================================================
+Queries per day: 1000
+Days per month: 30
+Monthly queries: 30000
+Total input tokens: 15000000
+Total output tokens: 6000000
+Input cost: $ 0.0
+Output cost: $ 0.0
+Estimated monthly API cost: $ 0.0
+
+Note: Local Ollama inference has no per-token API charge.
+Hardware, electricity, and maintenance costs are not included.

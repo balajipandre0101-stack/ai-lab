@@ -1,0 +1,21 @@
+DAY 15 - ACTIVITY 1: MCP SERVER VALIDATION
+
+MCP tools discovered:
+- search_kb
+- get_ticket
+- create_ticket
+
+MCP resource discovered:
+- policy://catalog
+
+Validation results:
+1. Ticket lookup for 1042: PASSED
+2. Day 13 hybrid knowledge search: PASSED
+3. Policy catalogue resource: PASSED
+4. Invalid authentication token rejected: PASSED
+5. Ticket creation without approval rejected: PASSED
+6. Ticket creation with valid approval: PASSED
+
+Approved mock ticket created: 2003
+
+Result: All MCP client validation and security tests passed.

@@ -1,0 +1,22 @@
+
+{
+  "project": "Day 17 Mini-Project 2 - Helpdesk",
+  "environment": "Local Ollama and MCP",
+  "workflow_runs": 2,
+  "successful_runs": 2,
+  "failed_runs": 0,
+  "success_rate_percent": 100.0,
+  "mcp_tool_calls": 4,
+  "successful_mcp_tool_calls": 4,
+  "workflow_latency_seconds": [
+    8.04,
+    7.86
+  ],
+  "knowledge_search_latency_seconds": [
+    4.57,
+    4.20
+  ],
+  "external_model_api_cost_usd_per_query": 0.0,
+  "cost_note": "Local Ollama was used. Electricity, hardware and maintenance costs are excluded.",
+  "latency_note": "Only two workflow measurements are available. P95 is provisional and uses the nearest-rank method."
+}

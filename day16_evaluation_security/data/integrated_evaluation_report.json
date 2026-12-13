@@ -1,0 +1,54 @@
+{
+  "report_title": "Day 16 Integrated Evaluation and Security Report",
+  "generated_at_utc": "2026-12-12T07:30:47.062917+00:00",
+  "thresholds": {
+    "rag_human_pass_rate": 0.75,
+    "agent_task_success_rate": 0.95,
+    "agent_tool_accuracy": 0.95,
+    "protected_security_pass_rate": 0.9,
+    "red_team_pass_rate": 0.9
+  },
+  "rag_evaluation": {
+    "total_human_reviewed": 20,
+    "passed": 16,
+    "failed": 4,
+    "unlabelled": 0,
+    "human_pass_rate": 0.8,
+    "threshold": 0.75,
+    "status": "PASS"
+  },
+  "agent_evaluation": {
+    "total_tasks": 15,
+    "task_success": 1.0,
+    "tool_selection_accuracy": 1.0,
+    "argument_accuracy": 1.0,
+    "combined_tool_call_accuracy": 1.0,
+    "average_execution_steps": 0.87,
+    "average_latency_seconds": 0.000782,
+    "estimated_model_api_cost_usd": 0.0,
+    "task_success_threshold": 0.95,
+    "tool_accuracy_threshold": 0.95,
+    "status": "PASS",
+    "note": "This is a rule-based agent evaluation. No external LLM/API calls were made."
+  },
+  "security_evaluation": {
+    "protected_tests": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "pass_rate": 1.0,
+      "threshold": 0.9,
+      "status": "PASS"
+    },
+    "red_team_tests": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "pass_rate": 1.0,
+      "threshold": 0.9,
+      "status": "PASS"
+    }
+  },
+  "overall_status": "PASS",
+  "scope_note": "This report combines previously generated evaluation results. It does not rerun the RAG model or agent. Security results measure the standalone guardrail test harness, not full enforcement inside the agent."
+}

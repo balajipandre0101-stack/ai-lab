@@ -1,0 +1,88 @@
+INV-1001: PASS
+Expected: {'invoice_number': 'INV-1001', 'vendor_name': 'Vendor 1', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 1500}
+Actual: {'invoice_number': 'INV-1001', 'vendor_name': 'Vendor 1', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 1500.0}
+
+INV-1002: PASS
+Expected: {'invoice_number': 'INV-1002', 'vendor_name': 'Vendor 2', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 2000}
+Actual: {'invoice_number': 'INV-1002', 'vendor_name': 'Vendor 2', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 2000.0}
+
+INV-1003: PASS
+Expected: {'invoice_number': 'INV-1003', 'vendor_name': 'Vendor 3', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 2500}
+Actual: {'invoice_number': 'INV-1003', 'vendor_name': 'Vendor 3', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 2500.0}
+
+INV-1004: PASS
+Expected: {'invoice_number': 'INV-1004', 'vendor_name': 'Vendor 4', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 3000}
+Actual: {'invoice_number': 'INV-1004', 'vendor_name': 'Vendor 4', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 3000.0}
+
+INV-1005: PASS
+Expected: {'invoice_number': 'INV-1005', 'vendor_name': 'Vendor 5', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 3500}
+Actual: {'invoice_number': 'INV-1005', 'vendor_name': 'Vendor 5', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 3500.0}
+
+INV-1006: PASS
+Expected: {'invoice_number': 'INV-1006', 'vendor_name': 'Vendor 6', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 4000}
+Actual: {'invoice_number': 'INV-1006', 'vendor_name': 'Vendor 6', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 4000.0}
+
+INV-1007: PASS
+Expected: {'invoice_number': 'INV-1007', 'vendor_name': 'Vendor 7', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 4500}
+Actual: {'invoice_number': 'INV-1007', 'vendor_name': 'Vendor 7', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 4500.0}
+
+INV-1008: PASS
+Expected: {'invoice_number': 'INV-1008', 'vendor_name': 'Vendor 8', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 5000}
+Actual: {'invoice_number': 'INV-1008', 'vendor_name': 'Vendor 8', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 5000.0}
+
+INV-1009: PASS
+Expected: {'invoice_number': 'INV-1009', 'vendor_name': 'Vendor 9', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 5500}
+Actual: {'invoice_number': 'INV-1009', 'vendor_name': 'Vendor 9', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 5500.0}
+
+INV-1010: PASS
+Expected: {'invoice_number': 'INV-1010', 'vendor_name': 'Vendor 10', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 6000}
+Actual: {'invoice_number': 'INV-1010', 'vendor_name': 'Vendor 10', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 6000.0}
+
+INV-1011: PASS
+Expected: {'invoice_number': 'INV-1011', 'vendor_name': 'Vendor 11', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 6500}
+Actual: {'invoice_number': 'INV-1011', 'vendor_name': 'Vendor 11', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 6500.0}
+
+INV-1012: PASS
+Expected: {'invoice_number': 'INV-1012', 'vendor_name': 'Vendor 12', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 7000}
+Actual: {'invoice_number': 'INV-1012', 'vendor_name': 'Vendor 12', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 7000.0}
+
+INV-1013: PASS
+Expected: {'invoice_number': 'INV-1013', 'vendor_name': 'Vendor 13', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 7500}
+Actual: {'invoice_number': 'INV-1013', 'vendor_name': 'Vendor 13', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 7500.0}
+
+INV-1014: PASS
+Expected: {'invoice_number': 'INV-1014', 'vendor_name': 'Vendor 14', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 8000}
+Actual: {'invoice_number': 'INV-1014', 'vendor_name': 'Vendor 14', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 8000.0}
+
+INV-1015: PASS
+Expected: {'invoice_number': 'INV-1015', 'vendor_name': 'Vendor 15', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 8500}
+Actual: {'invoice_number': 'INV-1015', 'vendor_name': 'Vendor 15', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 8500.0}
+
+INV-1016: PASS
+Expected: {'invoice_number': 'INV-1016', 'vendor_name': 'Vendor 16', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 9000}
+Actual: {'invoice_number': 'INV-1016', 'vendor_name': 'Vendor 16', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 9000.0}
+
+INV-1017: PASS
+Expected: {'invoice_number': 'INV-1017', 'vendor_name': 'Vendor 17', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 9500}
+Actual: {'invoice_number': 'INV-1017', 'vendor_name': 'Vendor 17', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 9500.0}
+
+INV-1018: PASS
+Expected: {'invoice_number': 'INV-1018', 'vendor_name': 'Vendor 18', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 10000}
+Actual: {'invoice_number': 'INV-1018', 'vendor_name': 'Vendor 18', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 10000.0}
+
+INV-1019: PASS
+Expected: {'invoice_number': 'INV-1019', 'vendor_name': 'Vendor 19', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 10500}
+Actual: {'invoice_number': 'INV-1019', 'vendor_name': 'Vendor 19', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 10500.0}
+
+INV-1020: PASS
+Expected: {'invoice_number': 'INV-1020', 'vendor_name': 'Vendor 20', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 11000}
+Actual: {'invoice_number': 'INV-1020', 'vendor_name': 'Vendor 20', 'invoice_date': '2026-12-09', 'currency': 'INR', 'total_amount': 11000.0}
+
+
+--- EVALUATION SUMMARY ---
+Total invoices: 20
+Passed: 20
+Failed or errors: 0
+Validation accuracy: 100.00%
+Required threshold: 95%
+Overall result: PASS

@@ -1,0 +1,18 @@
+DAY 17 - MODEL ROUTING TEST
+============================================================
+
+Question: What is an account lockout?
+Selected model: llama3.2:1b
+Response time: 14927.51 ms
+Answer preview: An account lockout is a security measure implemented by online services, such as social media platforms, email providers, and online banking, to prevent unauthorized access to an account. When an account is locked out, the user is unable to log in or access their account until they enter a verificat
+
+Question: Explain in detail how to handle a security incident and compare the required reporting steps with suspicious email reporting.
+Selected model: llama3.2:3b
+Response time: 78978.67 ms
+Answer preview: Handling a security incident requires a structured approach to minimize downtime, contain the breach, and prevent further damage. Here's a step-by-step guide on how to handle a security incident, including the required reporting steps and suspicious email reporting:
+
+**Incident Response Plan**
+
+Befo
+
+Model routing test completed.

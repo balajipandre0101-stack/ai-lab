@@ -1,0 +1,103 @@
+{
+    "name": "tool.execution",
+    "context": {
+        "trace_id": "0x6d31207e752d6cf86b9ee3a885f009b4",
+        "span_id": "0x5d501381b5847d5a",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x7b6b0a8943b4151a",
+    "start_time": "2026-12-13T05:31:10.086634Z",
+    "end_time": "2026-12-13T05:31:10.087158Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "tool.name": "check_ticket",
+        "tool.permission": "read",
+        "tool.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "abdd0dfa-39d3-4150-a552-42d6d4e50221",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "agent.execution",
+    "context": {
+        "trace_id": "0x6d31207e752d6cf86b9ee3a885f009b4",
+        "span_id": "0x7b6b0a8943b4151a",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x61408c65a0aa37a3",
+    "start_time": "2026-12-13T05:31:10.086574Z",
+    "end_time": "2026-12-13T05:31:10.087351Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "tool.name": "check_ticket"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "abdd0dfa-39d3-4150-a552-42d6d4e50221",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "helpdesk.request",
+    "context": {
+        "trace_id": "0x6d31207e752d6cf86b9ee3a885f009b4",
+        "span_id": "0x61408c65a0aa37a3",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T05:31:10.086515Z",
+    "end_time": "2026-12-13T05:31:10.087421Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "request.id": "a8fc5bcf-299b-4c2d-b7ad-4686c8111ae0",
+        "agent.type": "rule-based-helpdesk",
+        "tool.name": "check_ticket",
+        "request.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "abdd0dfa-39d3-4150-a552-42d6d4e50221",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+
+Final traced response: Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting

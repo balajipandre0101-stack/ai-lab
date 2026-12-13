@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Q01",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the minimum password requirements as containing at least 12 characters, directly addressing the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q02",
+    "human_label": "FAIL",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer does not provide the correct information and is not relevant to the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q03",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer is correct, complete, relevant, and supported by the expected policy information.",
+    "agreement": true
+  },
+  {
+    "id": "Q04",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the manager's approval requirement and is free of grammatical errors.",
+    "agreement": true
+  },
+  {
+    "id": "Q05",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy and is relevant to the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q06",
+    "human_label": "FAIL",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer is incomplete as it does not directly address the question and fails to provide a clear stance on whether employees can rely only on their laptop for storing business files.",
+    "agreement": true
+  },
+  {
+    "id": "Q07",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy for sharing confidential company information and addresses the classification requirement.",
+    "agreement": true
+  },
+  {
+    "id": "Q08",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the required action according to the Lost Device Policy.",
+    "agreement": true
+  },
+  {
+    "id": "Q09",
+    "human_label": "PASS",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer does not directly answer the question about who should be notified about a lost company laptop.",
+    "agreement": false
+  },
+  {
+    "id": "Q10",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy information and directly addresses the question.",
+    "agreement": true
+  }
+]

@@ -1,0 +1,19 @@
+Day 12 – Policy Q&A RAG v1
+Final Smoke Test Results
+
+Total questions: 15
+Passed: 14
+Failed or errors: 1
+Accuracy: 93.33%
+Required minimum: 11/15
+Overall result: PASS
+
+RAG pipeline features:
+- Policy document ingestion
+- Text chunking and metadata
+- ChromaDB vector storage
+- Top-k retrieval with similarity distances
+- LLM-based answer generation
+- Source chunk citations
+- Relevance threshold and refusal handling
+- Original retrieved policy text included for verification

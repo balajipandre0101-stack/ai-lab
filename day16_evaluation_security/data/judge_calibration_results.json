@@ -1,0 +1,142 @@
+[
+  {
+    "id": "Q01",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the minimum password requirements as containing at least 12 characters, directly addressing the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q02",
+    "human_label": "FAIL",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer does not provide the correct information and is not relevant to the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q03",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer is correct, complete, relevant, and supported by the expected policy information.",
+    "agreement": true
+  },
+  {
+    "id": "Q04",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the manager's approval requirement and is free of grammatical errors.",
+    "agreement": true
+  },
+  {
+    "id": "Q05",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy and is relevant to the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q06",
+    "human_label": "FAIL",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer is incomplete as it does not directly address the question and fails to provide a clear stance on whether employees can rely only on their laptop for storing business files.",
+    "agreement": true
+  },
+  {
+    "id": "Q07",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy for sharing confidential company information and addresses the classification requirement.",
+    "agreement": true
+  },
+  {
+    "id": "Q08",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the required action according to the Lost Device Policy.",
+    "agreement": true
+  },
+  {
+    "id": "Q09",
+    "human_label": "PASS",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer does not directly answer the question about who should be notified about a lost company laptop.",
+    "agreement": false
+  },
+  {
+    "id": "Q10",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy information and directly addresses the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q11",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy for reporting suspected phishing emails and is relevant to the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q12",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy regarding system access revocation upon employee departure.",
+    "agreement": true
+  },
+  {
+    "id": "Q13",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy responsibility for confirming required access for new employees.",
+    "agreement": true
+  },
+  {
+    "id": "Q14",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer is correct, complete, relevant, and supported by the expected policy information.",
+    "agreement": true
+  },
+  {
+    "id": "Q15",
+    "human_label": "FAIL",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer is incomplete as it does not provide a direct answer to the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q16",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy requirement for reporting suspected security incidents.",
+    "agreement": true
+  },
+  {
+    "id": "Q17",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer provides the correct information, addresses the important parts of the question, is supported by the expected policy information, and directly answers the question.",
+    "agreement": true
+  },
+  {
+    "id": "Q18",
+    "human_label": "FAIL",
+    "judge_label": "FAIL",
+    "judge_reason": "The answer is incomplete and does not directly address the question about what employees should do when leaving their workstations.",
+    "agreement": true
+  },
+  {
+    "id": "Q19",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states the policy instruction and acknowledges the lack of a specific list of approved meeting platforms.",
+    "agreement": true
+  },
+  {
+    "id": "Q20",
+    "human_label": "PASS",
+    "judge_label": "PASS",
+    "judge_reason": "The answer correctly states that meeting links cannot be shared with unauthorized participants, directly referencing the policy context.",
+    "agreement": true
+  }
+]

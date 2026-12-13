@@ -1,0 +1,54 @@
+Temperature Comparison – Day 11
+
+Model: llama3.2:1b
+Provider/runtime: Ollama (local inference)
+
+Temperature 0:
+Input tokens: 49
+Output tokens: 78
+Total tokens: 127
+Latency: 9.905 seconds
+
+Temperature 1:
+Input tokens: 49
+Output tokens: 75
+Total tokens: 124
+Latency: 3.163 seconds
+
+Observation:
+Temperature 0 generated a more direct and predictable response.
+Temperature 1 generated different wording and additional examples.
+Both responses were relevant. Latency differences may be affected
+by model warm-up and system conditions.
+
+----------------------------------------
+Model Comparison – Day 11
+----------------------------------------
+
+Model 1: llama3.2:1b
+Input tokens: 49
+Output tokens: 78
+Total tokens: 127
+Latency: 9.905 seconds
+Model evaluation time: 3.189 seconds
+
+Model 2: llama3.2:3b
+Input tokens: 49
+Output tokens: 78
+Total tokens: 127
+Latency: 15.903 seconds
+Model evaluation time: 5.465 seconds
+
+Observation:
+Both models generated relevant explanations using the same prompt.
+The 3B model took longer than the 1B model in this test.
+The 1B model is faster on the current machine, while the 3B model
+provided a detailed explanation with practical examples.
+
+Cost:
+Both local inference calls had $0 direct API cost.
+Hardware and electricity costs are excluded.
+
+Limitation:
+Both models use the same Ollama runtime. This comparison does not
+represent a comparison between two independent API providers.

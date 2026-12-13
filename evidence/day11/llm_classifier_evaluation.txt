@@ -1,0 +1,81 @@
+DAY 11 - LLM TICKET CLASSIFIER EVALUATION
+Model: llama3.2:3b
+Test tickets: 21
+
+--- ZERO_SHOT ---
+Accuracy: 0.9524
+Macro F1: 0.9521
+Errors: 0
+Classification report:
+              precision    recall  f1-score   support
+
+        High       1.00      0.86      0.92         7
+      Medium       0.88      1.00      0.93         7
+         Low       1.00      1.00      1.00         7
+
+    accuracy                           0.95        21
+   macro avg       0.96      0.95      0.95        21
+weighted avg       0.96      0.95      0.95        21
+
+
+Ticket-level results:
+Actual: Medium | Predicted: Medium | Ticket: Application is running very slowly
+Actual: Medium | Predicted: Medium | Ticket: Laptop battery drains quickly during meetings
+Actual: Low | Predicted: Low | Ticket: Request an additional notebook for IT training
+Actual: Medium | Predicted: Medium | Ticket: Employee cannot install an approved business application
+Actual: Low | Predicted: Low | Ticket: Request a new computer mouse
+Actual: High | Predicted: High | Ticket: Company-wide authentication service is unavailable
+Actual: High | Predicted: High | Ticket: The main authentication platform is down for all staff
+Actual: Low | Predicted: Low | Ticket: Please update the profile display picture
+Actual: Medium | Predicted: Medium | Ticket: Email synchronization is delayed for one employee
+Actual: Low | Predicted: Low | Ticket: Request keyboard replacement
+Actual: Low | Predicted: Low | Ticket: Request a software user guide
+Actual: Low | Predicted: Low | Ticket: Please update my desktop wallpaper
+Actual: Medium | Predicted: Medium | Ticket: Employee experiences repeated application login errors
+Actual: High | Predicted: High | Ticket: Business application outage across departments
+Actual: High | Predicted: High | Ticket: Online transaction processing has completely stopped
+Actual: High | Predicted: Medium | Ticket: Staff across the company cannot use the payroll system
+Actual: High | Predicted: High | Ticket: Ransomware alert detected on employee computer
+Actual: High | Predicted: High | Ticket: Production website is returning errors to all customers
+Actual: Low | Predicted: Low | Ticket: Please provide instructions for using the meeting software
+Actual: Medium | Predicted: Medium | Ticket: Access to the team calendar is denied for one user
+Actual: Medium | Predicted: Medium | Ticket: VPN connection fails for one employee
+
+--- FEW_SHOT ---
+Accuracy: 0.9524
+Macro F1: 0.9521
+Errors: 0
+Classification report:
+              precision    recall  f1-score   support
+
+        High       1.00      1.00      1.00         7
+      Medium       1.00      0.86      0.92         7
+         Low       0.88      1.00      0.93         7
+
+    accuracy                           0.95        21
+   macro avg       0.96      0.95      0.95        21
+weighted avg       0.96      0.95      0.95        21
+
+
+Ticket-level results:
+Actual: Medium | Predicted: Medium | Ticket: Application is running very slowly
+Actual: Medium | Predicted: Low | Ticket: Laptop battery drains quickly during meetings
+Actual: Low | Predicted: Low | Ticket: Request an additional notebook for IT training
+Actual: Medium | Predicted: Medium | Ticket: Employee cannot install an approved business application
+Actual: Low | Predicted: Low | Ticket: Request a new computer mouse
+Actual: High | Predicted: High | Ticket: Company-wide authentication service is unavailable
+Actual: High | Predicted: High | Ticket: The main authentication platform is down for all staff
+Actual: Low | Predicted: Low | Ticket: Please update the profile display picture
+Actual: Medium | Predicted: Medium | Ticket: Email synchronization is delayed for one employee
+Actual: Low | Predicted: Low | Ticket: Request keyboard replacement
+Actual: Low | Predicted: Low | Ticket: Request a software user guide
+Actual: Low | Predicted: Low | Ticket: Please update my desktop wallpaper
+Actual: Medium | Predicted: Medium | Ticket: Employee experiences repeated application login errors
+Actual: High | Predicted: High | Ticket: Business application outage across departments
+Actual: High | Predicted: High | Ticket: Online transaction processing has completely stopped
+Actual: High | Predicted: High | Ticket: Staff across the company cannot use the payroll system
+Actual: High | Predicted: High | Ticket: Ransomware alert detected on employee computer
+Actual: High | Predicted: High | Ticket: Production website is returning errors to all customers
+Actual: Low | Predicted: Low | Ticket: Please provide instructions for using the meeting software
+Actual: Medium | Predicted: Medium | Ticket: Access to the team calendar is denied for one user
+Actual: Medium | Predicted: Medium | Ticket: VPN connection fails for one employee

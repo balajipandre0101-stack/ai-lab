@@ -1,0 +1,45 @@
+DAY 11 - ACTIVITY 3
+Prompt and Context Engineering Evaluation
+Prompt version: invoice_extraction_v2
+Model: llama3.2:3b
+
+TEST-501 - PASS
+Currency: INR
+Latency: 20.85 seconds
+Expected: {'invoice_number': 'TEST-501', 'vendor_name': 'Alpha Technologies', 'invoice_date': '2026-12-01', 'currency': 'INR', 'total_amount': 2500}
+Actual: {'invoice_number': 'TEST-501', 'vendor_name': 'Alpha Technologies', 'invoice_date': '2026-12-01', 'currency': 'INR', 'total_amount': 2500.0}
+
+
+TEST-502 - PASS
+Currency: USD
+Latency: 7.37 seconds
+Expected: {'invoice_number': 'TEST-502', 'vendor_name': 'Global Systems', 'invoice_date': '2026-12-02', 'currency': 'USD', 'total_amount': 350}
+Actual: {'invoice_number': 'TEST-502', 'vendor_name': 'Global Systems', 'invoice_date': '2026-12-02', 'currency': 'USD', 'total_amount': 350.0}
+
+
+TEST-503 - PASS
+Currency: EUR
+Latency: 7.34 seconds
+Expected: {'invoice_number': 'TEST-503', 'vendor_name': 'Euro Solutions', 'invoice_date': '2026-12-03', 'currency': 'EUR', 'total_amount': 450}
+Actual: {'invoice_number': 'TEST-503', 'vendor_name': 'Euro Solutions', 'invoice_date': '2026-12-03', 'currency': 'EUR', 'total_amount': 450.0}
+
+
+TEST-504 - PASS
+Currency: INR
+Latency: 5.68 seconds
+Expected: {'invoice_number': 'TEST-504', 'vendor_name': 'Bright Services', 'invoice_date': '2026-12-04', 'currency': 'INR', 'total_amount': 7800}
+Actual: {'invoice_number': 'TEST-504', 'vendor_name': 'Bright Services', 'invoice_date': '2026-12-04', 'currency': 'INR', 'total_amount': 7800.0}
+
+
+TEST-505 - PASS
+Currency: GBP
+Latency: 6.27 seconds
+Expected: {'invoice_number': 'TEST-505', 'vendor_name': 'Pacific Consulting', 'invoice_date': '2026-12-05', 'currency': 'GBP', 'total_amount': 600}
+Actual: {'invoice_number': 'TEST-505', 'vendor_name': 'Pacific Consulting', 'invoice_date': '2026-12-05', 'currency': 'GBP', 'total_amount': 600.0}
+
+
+--- SUMMARY ---
+Total test inputs: 5
+Passed: 5
+Failed or errors: 0
+Exact-match accuracy: 100.00%

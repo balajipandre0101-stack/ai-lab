@@ -1,0 +1,561 @@
+DAY 17 - DAY 12 RAG TRACING
+============================================================
+
+Question: What should I do if my account is locked?
+{
+    "name": "day12.rag.retrieve",
+    "context": {
+        "trace_id": "0x27a6dda86b1a953fe85095f47e2843c6",
+        "span_id": "0xac7c56c12ab41d7c",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x45b66df21ee20638",
+    "start_time": "2026-12-13T07:01:02.311661Z",
+    "end_time": "2026-12-13T07:01:02.426109Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "operation.status": "success",
+        "operation.duration_ms": 114.39497899846174
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.llm_generation",
+    "context": {
+        "trace_id": "0x27a6dda86b1a953fe85095f47e2843c6",
+        "span_id": "0x1b218f760accdeb6",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x45b66df21ee20638",
+    "start_time": "2026-12-13T07:01:02.426437Z",
+    "end_time": "2026-12-13T07:01:06.871070Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "llm.model": "llama3.2:3b",
+        "operation.duration_ms": 4444.595757988282,
+        "operation.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.request",
+    "context": {
+        "trace_id": "0x27a6dda86b1a953fe85095f47e2843c6",
+        "span_id": "0x45b66df21ee20638",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T07:01:02.311610Z",
+    "end_time": "2026-12-13T07:01:06.871307Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "What should I do if my account is locked?",
+        "rag.retrieved_chunks": 1,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Answer: Based on the policy context, here is the answer to the user's question:
+
+If your account is locked, you should contact the IT service desk to request account recovery, as stated in the policy: "Users should contact the IT service desk to request account recovery."
+
+Relevant policy text (verbatim):
+# Account Lockout ## Policy Details An account is temporarily locked after five consecutive failed login attempts. Users should contact the IT service desk to request account recovery. ## Document Info
+------------------------------------------------------------
+
+Question: How should I report a suspicious email?
+{
+    "name": "day12.rag.retrieve",
+    "context": {
+        "trace_id": "0xe3c9fbcb9d09e10723aa2d61694ce123",
+        "span_id": "0x1411441f32e00cc4",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xafd1811bdf25bc13",
+    "start_time": "2026-12-13T07:01:06.871501Z",
+    "end_time": "2026-12-13T07:01:06.917334Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "operation.status": "success",
+        "operation.duration_ms": 45.808041002601385
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.llm_generation",
+    "context": {
+        "trace_id": "0xe3c9fbcb9d09e10723aa2d61694ce123",
+        "span_id": "0x55816ac8cee436e0",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xafd1811bdf25bc13",
+    "start_time": "2026-12-13T07:01:06.917563Z",
+    "end_time": "2026-12-13T07:01:12.356443Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "llm.model": "llama3.2:3b",
+        "operation.duration_ms": 5438.846770004602,
+        "operation.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.request",
+    "context": {
+        "trace_id": "0xe3c9fbcb9d09e10723aa2d61694ce123",
+        "span_id": "0xafd1811bdf25bc13",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T07:01:06.871465Z",
+    "end_time": "2026-12-13T07:01:12.356648Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "How should I report a suspicious email?",
+        "rag.retrieved_chunks": 1,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Answer: According to the policy, you should report a suspicious email to the security team. The relevant sentence from the policy context is:
+
+"Suspected phishing emails must be reported to the security team."
+
+No additional instructions are provided in the policy context.
+
+Relevant policy text (verbatim):
+# Email Security ## Policy Details Employees must not open suspicious email attachments or click unknown links. Suspected phishing emails must be reported to the security team. ## Document Information
+------------------------------------------------------------
+
+Question: How can I access the company VPN?
+{
+    "name": "day12.rag.retrieve",
+    "context": {
+        "trace_id": "0xc2f08b6fdab6b9b119f13694e46904c0",
+        "span_id": "0xdb6c53147b9982d9",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x97d3921cfd5885ed",
+    "start_time": "2026-12-13T07:01:12.359219Z",
+    "end_time": "2026-12-13T07:01:12.407467Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "operation.status": "success",
+        "operation.duration_ms": 48.221921984804794
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.llm_generation",
+    "context": {
+        "trace_id": "0xc2f08b6fdab6b9b119f13694e46904c0",
+        "span_id": "0x7d8729042ff43151",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x97d3921cfd5885ed",
+    "start_time": "2026-12-13T07:01:12.407723Z",
+    "end_time": "2026-12-13T07:01:16.225343Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "llm.model": "llama3.2:3b",
+        "operation.duration_ms": 3817.591753002489,
+        "operation.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.request",
+    "context": {
+        "trace_id": "0xc2f08b6fdab6b9b119f13694e46904c0",
+        "span_id": "0x97d3921cfd5885ed",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T07:01:12.359182Z",
+    "end_time": "2026-12-13T07:01:16.229326Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "How can I access the company VPN?",
+        "rag.retrieved_chunks": 1,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Answer: To access the company VPN, you must use the approved company VPN. 
+
+Please note that multi-factor authentication is required for VPN connections.
+
+Relevant policy text (verbatim):
+# VPN Access ## Policy Details Remote employees must use the approved company VPN to access internal systems. Multi-factor authentication is required for VPN connections. ## Document Information - Policy ID: POL-005 - Section: VPN Access
+
+Source: vpn_access_chunk_1
+------------------------------------------------------------
+
+Question: What should I do after a security incident?
+{
+    "name": "day12.rag.retrieve",
+    "context": {
+        "trace_id": "0x3e57b630a6f75e6c9f60af5c2e415658",
+        "span_id": "0x26dcb3e016813fa7",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xdb9994bf66496210",
+    "start_time": "2026-12-13T07:01:16.229595Z",
+    "end_time": "2026-12-13T07:01:16.276737Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "operation.status": "success",
+        "operation.duration_ms": 47.11756101460196
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.llm_generation",
+    "context": {
+        "trace_id": "0x3e57b630a6f75e6c9f60af5c2e415658",
+        "span_id": "0xe5719c3dca1e29e2",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xdb9994bf66496210",
+    "start_time": "2026-12-13T07:01:16.276970Z",
+    "end_time": "2026-12-13T07:01:25.554416Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "llm.model": "llama3.2:3b",
+        "operation.duration_ms": 9277.41745399544,
+        "operation.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.request",
+    "context": {
+        "trace_id": "0x3e57b630a6f75e6c9f60af5c2e415658",
+        "span_id": "0xdb9994bf66496210",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T07:01:16.229559Z",
+    "end_time": "2026-12-13T07:01:25.554632Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "What should I do after a security incident?",
+        "rag.retrieved_chunks": 1,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Answer: Based on the policy context, here is the answer to the user's question:
+
+According to the policy, after a security incident, you should report it to the IT service desk immediately. The relevant instruction is:
+
+"Employees must report suspected security incidents to the IT service desk immediately."
+
+Additionally, the policy requires that reports include the affected system and a description of the issue. Therefore, you should also provide this information in your report.
+
+Relevant policy instru
+------------------------------------------------------------
+
+Question: How do I request software installation?
+{
+    "name": "day12.rag.retrieve",
+    "context": {
+        "trace_id": "0xd60e4c78f6f8fa6c5d8ef61096dda93a",
+        "span_id": "0x6a295673f9cab403",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2af997df982ce509",
+    "start_time": "2026-12-13T07:01:25.554844Z",
+    "end_time": "2026-12-13T07:01:25.601798Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "operation.status": "success",
+        "operation.duration_ms": 46.9230969902128
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.llm_generation",
+    "context": {
+        "trace_id": "0xd60e4c78f6f8fa6c5d8ef61096dda93a",
+        "span_id": "0x91457598e4c8cc56",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2af997df982ce509",
+    "start_time": "2026-12-13T07:01:25.602048Z",
+    "end_time": "2026-12-13T07:01:38.283108Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "llm.model": "llama3.2:3b",
+        "operation.duration_ms": 12681.006623985013,
+        "operation.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "day12.rag.request",
+    "context": {
+        "trace_id": "0xd60e4c78f6f8fa6c5d8ef61096dda93a",
+        "span_id": "0x2af997df982ce509",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T07:01:25.554807Z",
+    "end_time": "2026-12-13T07:01:38.283413Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "How do I request software installation?",
+        "rag.retrieved_chunks": 1,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "7c80195a-e6f4-4c57-8c02-f1ea80aa3f9f",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Answer: To request software installation, please follow these steps:
+
+1. Employees must submit a software installation request form to the IT department, which can be found on the company intranet.
+2. The request form must include the name and version of the software to be installed, as well as the reason for the installation.
+3. The request must be approved by the IT department before the software can be installed on company devices.
+4. Only approved and licensed software may be installed, as stated in
+------------------------------------------------------------
+
+Day 12 RAG tracing completed.

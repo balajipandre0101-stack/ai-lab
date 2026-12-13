@@ -1,37 +1,72 @@
-import numpy as np
-from sklearn.linear_model import LinearRegression
-from sklearn.metrics import mean_squared_error
-from sklearn.tree import DecisionTreeRegressor
+import matplotlib.pyplot as plt
+from sklearn.datasets import load_breast_cancer
+from sklearn.metrics import accuracy_score
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeClassifier
 
-# Sample dataset
-X = np.array([[1], [2], [3], [4], [5], [6], [7], [8], [9], [10]])
-y = np.array([2, 4, 5, 4, 5, 7, 8, 9, 10, 12])
 
-# Split data: first 7 for training, last 3 for testing
-X_train, X_test = X[:7], X[7:]
-y_train, y_test = y[:7], y[7:]
+def main():
+    # Load dataset
+    dataset = load_breast_cancer()
+    X = dataset.data
+    y = dataset.target
 
-# Model 1: Linear Regression
-linear_model = LinearRegression()
-linear_model.fit(X_train, y_train)
+    # Split dataset
+    X_train, X_test, y_train, y_test = train_test_split(
+        X,
+        y,
+        test_size=0.2,
+        random_state=42,
+        stratify=y,
+    )
 
-# Model 2: Deep Decision Tree
-tree_model = DecisionTreeRegressor(max_depth=None, random_state=42)
-tree_model.fit(X_train, y_train)
+    depths = range(1, 16)
+    train_accuracies = []
+    test_accuracies = []
 
-# Predictions and errors
-models = {
-    "Linear Regression": linear_model,
-    "Decision Tree": tree_model,
-}
+    # Train models with different depths
+    for depth in depths:
+        model = DecisionTreeClassifier(
+            max_depth=depth,
+            random_state=42,
+        )
 
-for name, model in models.items():
-    train_predictions = model.predict(X_train)
-    test_predictions = model.predict(X_test)
+        model.fit(X_train, y_train)
 
-    train_error = mean_squared_error(y_train, train_predictions)
-    test_error = mean_squared_error(y_test, test_predictions)
+        train_predictions = model.predict(X_train)
+        test_predictions = model.predict(X_test)
 
-    print(f"\n{name}")
-    print(f"Training MSE: {train_error:.2f}")
-    print(f"Testing MSE: {test_error:.2f}")
+        train_accuracy = accuracy_score(y_train, train_predictions)
+        test_accuracy = accuracy_score(y_test, test_predictions)
+
+        train_accuracies.append(train_accuracy)
+        test_accuracies.append(test_accuracy)
+
+        print(
+            f"Depth {depth:2}: "
+            f"Train Accuracy = {train_accuracy:.4f}, "
+            f"Test Accuracy = {test_accuracy:.4f}"
+        )
+
+    # Plot accuracy curves
+    plt.figure(figsize=(10, 6))
+    plt.plot(depths, train_accuracies, marker="o", label="Training Accuracy")
+    plt.plot(depths, test_accuracies, marker="s", label="Testing Accuracy")
+
+    plt.xlabel("Decision Tree Max Depth")
+    plt.ylabel("Accuracy")
+    plt.title("Training vs Testing Accuracy - Overfitting Analysis")
+    plt.xticks(list(depths))
+    plt.legend()
+    plt.grid(True)
+    plt.tight_layout()
+
+    plt.savefig("evidence/day10/activity2_overfitting.png")
+    plt.show()
+
+    print("\nOverfitting analysis completed.")
+    print("Plot saved to evidence/day10/activity2_overfitting.png")
+
+
+if __name__ == "__main__":
+    main()

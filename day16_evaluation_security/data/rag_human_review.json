@@ -1,0 +1,104 @@
+
+[
+  {
+    "id": "Q01",
+    "question": "What are the minimum password requirements?",
+    "reference_answer": "Passwords must contain at least 12 characters.",
+    "expected_source": "password_policy.md",
+    "retrieved_source": "password_policy_chunk_1",
+    "rag_answer": "According to the policy, the minimum password requirements are:\n\nPasswords must contain at least 12 characters.",
+    "human_label": "PASS",
+    "human_reason": "The answer correctly states the minimum password length of 12 characters and matches the reference answer."
+  },
+  {
+    "id": "Q02",
+    "question": "What should I do if I think my password has been compromised?",
+    "reference_answer": "If a password is compromised, it must be changed immediately and reported according to the security policy.",
+    "expected_source": "password_policy.md",
+    "retrieved_source": "email_security_chunk_1",
+    "rag_answer": "I don't know based on the available policies.",
+    "human_label": "FAIL",
+    "human_reason": "The RAG system retrieved the wrong policy source and failed to provide the required password compromise procedure."
+  },
+  {
+    "id": "Q03",
+    "question": "How do employees request access to company systems?",
+    "reference_answer": "Employees must submit an access request through the IT service portal.",
+    "expected_source": "access_request.md",
+    "retrieved_source": "access_request_chunk_1",
+    "rag_answer": "According to the policy, employees must submit an access request through the IT service portal.",
+    "human_label": "PASS",
+    "human_reason": "The answer correctly identifies the IT service portal as the access request process and matches the expected source."
+  },
+  {
+    "id": "Q04",
+    "question": "Who must approve an employee's access request?",
+    "reference_answer": "The employee's manager must approve access before it is granted.",
+    "expected_source": "access_request.md",
+    "retrieved_source": "access_request_chunk_1",
+    "rag_answer": "According to the policy, the employee's manager must approve access before itis granted.",
+    "human_label": "PASS",
+    "human_reason": "The answer correctly identifies the employee's manager as the approver. The missing space is only a formatting issue."
+  },
+  {
+    "id": "Q05",
+    "question": "Where should important business files be stored?",
+    "reference_answer": "Important business files should be stored in approved company storage locations.",
+    "expected_source": "data_backup.md",
+    "retrieved_source": "data_backup_chunk_1",
+    "rag_answer": "According to the policy, important business files should be stored in approved company storage locations.",
+    "human_label": "PASS",
+    "human_reason": "The answer correctly identifies approved company storage locations and matches the reference answer."
+  },
+  {
+    "id": "Q06",
+    "question": "Can employees rely only on their laptop for storing business files?",
+    "reference_answer": "No. Important business files should be stored in approved company storage locations and backed up according to the data backup policy.",
+    "expected_source": "data_backup.md",
+    "retrieved_source": "laptop_usage_chunk_1",
+    "rag_answer": "Based on the policy context, I found the following relevant sentences:\n\n\"Company laptops are intended primarily for business activities.\"\n\n\"Employees must lock their screens when leaving their workstations.\"\n\nThere is no specific instruction or sentence that directly addresses whether employees can rely only on their laptop for storing business files. However, it is implied that company laptops are intended for business activities, which may suggest that employees should use these laptops for storing business files.\n\nAdditionally, the policy does not provide specific guidance on data storage or file management. Therefore, I must respond:\n\nI don't know based on the available policies.",
+    "human_label": "FAIL",
+    "human_reason": "The system retrieved an unrelated laptop usage policy and did not clearly explain that business files must be stored in approved company storage locations."
+  },
+  {
+    "id": "Q07",
+    "question": "How should confidential company information be shared?",
+    "reference_answer": "Confidential company information must be shared only with authorized recipients and handled according to its classification.",
+    "expected_source": "data_classification.md",
+    "retrieved_source": "data_classification_chunk_1",
+    "rag_answer": "According to the policy, confidential company information must be shared withauthorized recipients only.\n\nAdditionally, the policy states that confidential information must be handled according to its classification, and company information must be handled according to its classification as well.",
+    "human_label": "PASS",
+    "human_reason": "The answer includes the key requirements of sharing information only with authorized recipients and following its classification. Minor spacing and repetition do not change the meaning."
+  },
+  {
+    "id": "Q08",
+    "question": "What should an employee do if a company device is stolen?",
+    "reference_answer": "The employee must report the stolen device immediately to the IT security team.",
+    "expected_source": "device_loss.md",
+    "retrieved_source": "device_loss_chunk_1",
+    "rag_answer": "Based on the policy context, here is the answer to the user's question:\n\nAccording to the Lost Device Policy (Section: Lost Device Policy, Policy ID: POL-010), if a company device is stolen, the employee should report it immediately to the IT security team.",
+    "human_label": "PASS",
+    "human_reason": "The answer correctly states that a stolen company device must be reported immediately to the IT security team."
+  },
+  {
+    "id": "Q09",
+    "question": "Who should be notified about a lost company laptop?",
+    "reference_answer": "The IT security team must be notified immediately about a lost or stolen company device.",
+    "expected_source": "device_loss.md",
+    "retrieved_source": "device_loss_chunk_1",
+    "rag_answer": "Based on the policy context, the relevant instruction is:\n\n\"A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.\"\n\nThis instruction indicates that the IT security team should be notified about a lost company device, but it does not specifically mention who should be notified.",
+    "human_label": "PASS",
+    "human_reason": "The answer correctly identifies the IT security team, even though its final sentence unnecessarily suggests that the recipient is not specified."
+  },
+  {
+    "id": "Q10",
+    "question": "What should employees avoid when receiving suspicious emails?",
+    "reference_answer": "Employees must avoid opening suspicious email attachments or clicking on unknown links.",
+    "expected_source": "email_security.md",
+    "retrieved_source": "email_security_chunk_1",
+    "rag_answer": "Based on the policy context, here is the answer to the user's question:\n\nEmployees must avoid opening suspicious email attachments or clicking on unknown links.",
+    "human_label": "PASS",
+    "human_reason": "The answer correctly identifies both risky actions: opening suspicious email attachments and clicking unknown links."
+  }
+]
+

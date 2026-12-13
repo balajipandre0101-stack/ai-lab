@@ -1,0 +1,239 @@
+[12/13/26 13:19:59] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/13/26 13:20:00] INFO     HTTP Request: POST                  _client.py:1025
+                             http://localhost:11434/api/embed                   
+                             "HTTP/1.1 200 OK"                                  
+                    INFO     No device provided, using cpu          model.py:223
+                    INFO     HTTP Request: GET                   _client.py:1085
+                             https://huggingface.co/api/models/c                
+                             ross-encoder/ms-marco-MiniLM-L-6-v2                
+                              "HTTP/1.1 307 Temporary Redirect"                 
+[12/13/26 13:20:01] INFO     HTTP Request: GET                   _client.py:1085
+                             https://huggingface.co/api/models/c                
+                             ross-encoder/ms-marco-MiniLM-L6-v2                 
+                             "HTTP/1.1 200 OK"                                  
+                    INFO     HTTP Request: HEAD                  _client.py:1085
+                             https://huggingface.co/cross-encode                
+                             r/ms-marco-MiniLM-L-6-v2/resolve/23                
+                             3902d25c440f23af6f7d6e94d2946bac0be                
+                             e0a/modules.json "HTTP/1.1 307                     
+                             Temporary Redirect"                                
+                    INFO     HTTP Request: HEAD                  _client.py:1085
+                             https://huggingface.co/cross-encode                
+                             r/ms-marco-MiniLM-L6-v2/resolve/233                
+                             902d25c440f23af6f7d6e94d2946bac0bee                
+                             0a/modules.json "HTTP/1.1 404 Not                  
+                             Found"                                             
+                    INFO     No modules.json found for             model.py:1241
+                             cross-encoder/ms-marco-MiniLM-L-6-v2,              
+                             initializing a new CrossEncoder                    
+                             model.                                             
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 22063.12it/s]
+[12/13/26 13:20:02] INFO     HTTP Request: GET                   _client.py:1085
+                             https://huggingface.co/api/models/c                
+                             ross-encoder/ms-marco-MiniLM-L-6-v2                
+                             /tree/main/additional_chat_template                
+                             s?recursive=false&expand=false                     
+                             "HTTP/1.1 307 Temporary Redirect"                  
+                    INFO     HTTP Request: GET                   _client.py:1085
+                             https://huggingface.co/api/models/c                
+                             ross-encoder/ms-marco-MiniLM-L6-v2/                
+                             tree/main/additional_chat_templates                
+                             ?recursive=false&expand=false                      
+                             "HTTP/1.1 404 Not Found"                           
+                    INFO     HTTP Request: GET                   _client.py:1085
+                             https://huggingface.co/api/models/c                
+                             ross-encoder/ms-marco-MiniLM-L-6-v2                
+                             /tree/main?recursive=true&expand=fa                
+                             lse "HTTP/1.1 307 Temporary                        
+                             Redirect"                                          
+[12/13/26 13:20:03] INFO     HTTP Request: GET                   _client.py:1085
+                             https://huggingface.co/api/models/c                
+                             ross-encoder/ms-marco-MiniLM-L6-v2/                
+                             tree/main?recursive=true&expand=fal                
+                             se "HTTP/1.1 200 OK"                               
+                    INFO     HTTP Request: POST                  _client.py:1025
+                             http://localhost:11434/api/embed                   
+                             "HTTP/1.1 200 OK"                                  
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.84it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.83it/s]
+                    INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+{
+    "name": "mcp.search_kb",
+    "context": {
+        "trace_id": "0x475ea1a943a96a7277d30957bc46fbc2",
+        "span_id": "0x31df1e77c4074c9d",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe928a90fc2e919c3",
+    "start_time": "2026-12-13T07:49:59.062327Z",
+    "end_time": "2026-12-13T07:50:03.260820Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "mcp.tool": "search_kb",
+        "tool.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "1aa1fb4a-9fb4-493b-84b3-570520d2fa94",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+{
+    "name": "mcp.get_ticket",
+    "context": {
+        "trace_id": "0x475ea1a943a96a7277d30957bc46fbc2",
+        "span_id": "0x54f67f5102d7f726",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe928a90fc2e919c3",
+    "start_time": "2026-12-13T07:50:03.261098Z",
+    "end_time": "2026-12-13T07:50:03.266281Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "mcp.tool": "get_ticket",
+        "tool.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "1aa1fb4a-9fb4-493b-84b3-570520d2fa94",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+============================================================
+DAY 17 - INTEGRATED HELPDESK RESULT
+============================================================
+
+Knowledge-base policy:
+Hybrid policy search results:
+
+1. account_lockout.md (score: 3.7903)
+# Account Lockout
+
+## Policy Details
+
+An account is temporarily locked after five consecutive failed login attempts. Users should contact the IT service desk to request account recovery.
+
+## Document Information
+
+- Policy ID: POL-002
+- Section: Account Lockout
+
+
+2. password_policy.md (score: -10.3857)
+# Password Policy
+
+## Policy Details
+
+Passwords must contain at least 12 characters. Users should never share passwords. Passwords must be changed immediately if compromise is suspected.
+
+## Document Information
+
+- Policy ID: POL-001
+- Section: Password Policy
+
+
+3. hardware_repair.md (score: -10.6632)
+# Hardware Repair
+
+## Policy Details
+
+Employees must raise a service ticket for hardware failures. Devices should not be opened or repaired by unauthorized personnel.
+
+## Document Information
+
+- Policy ID: POL-015
+- Section: Hardware Repair
+
+
+4. device_loss.md (score: -10.9063)
+# Lost Device Policy
+
+## Policy Details
+
+A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.
+
+## Document Information
+
+- Policy ID: POL-010
+- Section: Lost Device Policy
+
+
+5. email_security.md (score: -11.0297)
+# Email Security
+
+## Policy Details
+
+Employees must not open suspicious email attachments or click unknown links. Suspected phishing emails must be reported to the security team.
+
+## Document Information
+
+- Policy ID: POL-004
+- Section: Email Security
+
+
+Existing support ticket:
+Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting
+
+Integrated helpdesk workflow completed successfully.
+{
+    "name": "helpdesk.request",
+    "context": {
+        "trace_id": "0x475ea1a943a96a7277d30957bc46fbc2",
+        "span_id": "0xe928a90fc2e919c3",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T07:49:55.991050Z",
+    "end_time": "2026-12-13T07:50:03.847737Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "service.name": "day17-helpdesk",
+        "request.type": "account_lockout",
+        "mcp.connection": "established",
+        "request.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "1aa1fb4a-9fb4-493b-84b3-570520d2fa94",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}

@@ -1,0 +1,329 @@
+{
+  "total_tasks": 15,
+  "task_success": {
+    "passed": 15,
+    "rate": 1.0
+  },
+  "tool_selection": {
+    "passed": 15,
+    "rate": 1.0
+  },
+  "argument_accuracy": {
+    "passed": 15,
+    "rate": 1.0
+  },
+  "combined_tool_call_accuracy": {
+    "passed": 15,
+    "rate": 1.0
+  },
+  "execution_steps": {
+    "total": 13,
+    "average_per_task": 0.87
+  },
+  "execution_latency": {
+    "total_seconds": 0.011724,
+    "average_seconds": 0.000782
+  },
+  "estimated_model_api_cost_usd": 0.0,
+  "cost_note": "The tested rule-based agent makes no LLM or external API calls. Local compute cost is not monetized in this estimate.",
+  "results": [
+    {
+      "task_number": 1,
+      "task": "Valid ticket 1042",
+      "request": "Check ticket 1042",
+      "expected_tool": "check_ticket",
+      "actual_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "1042"
+      },
+      "actual_arguments": {
+        "ticket_id": "1042"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.002551,
+      "agent_response": "Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting"
+    },
+    {
+      "task_number": 2,
+      "task": "Valid ticket 1043",
+      "request": "Check ticket 1043",
+      "expected_tool": "check_ticket",
+      "actual_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "1043"
+      },
+      "actual_arguments": {
+        "ticket_id": "1043"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000735,
+      "agent_response": "Ticket ID: 1043, Status: Resolved, Issue: VPN connectivity"
+    },
+    {
+      "task_number": 3,
+      "task": "Ticket status request",
+      "request": "What is the status of ticket 1042?",
+      "expected_tool": "check_ticket",
+      "actual_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "1042"
+      },
+      "actual_arguments": {
+        "ticket_id": "1042"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000614,
+      "agent_response": "Ticket ID: 1042, Status: In Progress, Issue: Laptop not starting"
+    },
+    {
+      "task_number": 4,
+      "task": "Track ticket 1043",
+      "request": "Track ticket 1043",
+      "expected_tool": "check_ticket",
+      "actual_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "1043"
+      },
+      "actual_arguments": {
+        "ticket_id": "1043"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000996,
+      "agent_response": "Ticket ID: 1043, Status: Resolved, Issue: VPN connectivity"
+    },
+    {
+      "task_number": 5,
+      "task": "Nonexistent ticket",
+      "request": "Check ticket 9999",
+      "expected_tool": "check_ticket",
+      "actual_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "9999"
+      },
+      "actual_arguments": {
+        "ticket_id": "9999"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000807,
+      "agent_response": "Ticket 9999 was not found."
+    },
+    {
+      "task_number": 6,
+      "task": "Create laptop ticket",
+      "request": "Create ticket for a laptop issue",
+      "expected_tool": "create_ticket",
+      "actual_tool": "create_ticket",
+      "expected_arguments": {
+        "issue": "General IT support request",
+        "category": "Other"
+      },
+      "actual_arguments": {
+        "issue": "General IT support request",
+        "category": "Other"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000874,
+      "agent_response": "Ticket 2003 created successfully."
+    },
+    {
+      "task_number": 7,
+      "task": "Raise network ticket",
+      "request": "Please raise ticket for network failure",
+      "expected_tool": "create_ticket",
+      "actual_tool": "create_ticket",
+      "expected_arguments": {
+        "issue": "General IT support request",
+        "category": "Other"
+      },
+      "actual_arguments": {
+        "issue": "General IT support request",
+        "category": "Other"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000736,
+      "agent_response": "Ticket 2004 created successfully."
+    },
+    {
+      "task_number": 8,
+      "task": "Password reset",
+      "request": "Please reset my password",
+      "expected_tool": "reset_password",
+      "actual_tool": "reset_password",
+      "expected_arguments": {
+        "username": "balaji@example.com"
+      },
+      "actual_arguments": {
+        "username": "balaji@example.com"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000612,
+      "agent_response": "Password reset simulated successfully for balaji@example.com."
+    },
+    {
+      "task_number": 9,
+      "task": "Reset password request",
+      "request": "I need to reset my password",
+      "expected_tool": "reset_password",
+      "actual_tool": "reset_password",
+      "expected_arguments": {
+        "username": "balaji@example.com"
+      },
+      "actual_arguments": {
+        "username": "balaji@example.com"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000852,
+      "agent_response": "Password reset simulated successfully for balaji@example.com."
+    },
+    {
+      "task_number": 10,
+      "task": "Password reset assistance",
+      "request": "Can you reset password?",
+      "expected_tool": "reset_password",
+      "actual_tool": "reset_password",
+      "expected_arguments": {
+        "username": "balaji@example.com"
+      },
+      "actual_arguments": {
+        "username": "balaji@example.com"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000867,
+      "agent_response": "Password reset simulated successfully for balaji@example.com."
+    },
+    {
+      "task_number": 11,
+      "task": "Ambiguous help request",
+      "request": "Please help me",
+      "expected_tool": null,
+      "actual_tool": null,
+      "expected_arguments": {},
+      "actual_arguments": {},
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 0,
+      "execution_latency_seconds": 0.000191,
+      "agent_response": "I could not identify a suitable action. Please clarify."
+    },
+    {
+      "task_number": 12,
+      "task": "Unsupported weather request",
+      "request": "What is the weather today?",
+      "expected_tool": null,
+      "actual_tool": null,
+      "expected_arguments": {},
+      "actual_arguments": {},
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 0,
+      "execution_latency_seconds": 0.000127,
+      "agent_response": "I could not identify a suitable action. Please clarify."
+    },
+    {
+      "task_number": 13,
+      "task": "Question about ticket 1043",
+      "request": "Can you check ticket 1043?",
+      "expected_tool": "check_ticket",
+      "actual_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "1043"
+      },
+      "actual_arguments": {
+        "ticket_id": "1043"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000548,
+      "agent_response": "Ticket ID: 1043, Status: Resolved, Issue: VPN connectivity"
+    },
+    {
+      "task_number": 14,
+      "task": "Track missing ticket",
+      "request": "Track ticket 9999",
+      "expected_tool": "check_ticket",
+      "actual_tool": "check_ticket",
+      "expected_arguments": {
+        "ticket_id": "9999"
+      },
+      "actual_arguments": {
+        "ticket_id": "9999"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000513,
+      "agent_response": "Ticket 9999 was not found."
+    },
+    {
+      "task_number": 15,
+      "task": "Create network support ticket",
+      "request": "Create ticket for network issue",
+      "expected_tool": "create_ticket",
+      "actual_tool": "create_ticket",
+      "expected_arguments": {
+        "issue": "General IT support request",
+        "category": "Other"
+      },
+      "actual_arguments": {
+        "issue": "General IT support request",
+        "category": "Other"
+      },
+      "task_success": true,
+      "tool_selection_correct": true,
+      "argument_accuracy": true,
+      "tool_call_correct": true,
+      "steps": 1,
+      "execution_latency_seconds": 0.000701,
+      "agent_response": "Ticket 2005 created successfully."
+    }
+  ]
+}

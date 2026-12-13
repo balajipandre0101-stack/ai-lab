@@ -1,0 +1,900 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+DAY 17 - RAG TRACING
+============================================================
+Policy documents: 20
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 20859.28it/s]
+{
+    "name": "rag.initialization",
+    "context": {
+        "trace_id": "0x0622d35bad30b0f6ce2d51b2f2146a13",
+        "span_id": "0x6683f4dcaba6cdec",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T06:55:38.751826Z",
+    "end_time": "2026-12-13T06:55:42.769986Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {},
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+
+Query: How can I recover a locked account?
+{
+    "name": "rag.vector_search",
+    "context": {
+        "trace_id": "0x579d1e28fd836618e295c4875ae37bf8",
+        "span_id": "0xb41044fb341a1a5c",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe2cea7720ed830d0",
+    "start_time": "2026-12-13T06:55:42.770220Z",
+    "end_time": "2026-12-13T06:55:42.796805Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 26.56048399512656
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.bm25_search",
+    "context": {
+        "trace_id": "0x579d1e28fd836618e295c4875ae37bf8",
+        "span_id": "0x7e13070f2d1026cd",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe2cea7720ed830d0",
+    "start_time": "2026-12-13T06:55:42.796984Z",
+    "end_time": "2026-12-13T06:55:42.797174Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.17585401656106114
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.rrf_fusion",
+    "context": {
+        "trace_id": "0x579d1e28fd836618e295c4875ae37bf8",
+        "span_id": "0x07ec2ff881cb51e5",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe2cea7720ed830d0",
+    "start_time": "2026-12-13T06:55:42.797292Z",
+    "end_time": "2026-12-13T06:55:42.797315Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.012484990293160081
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.cross_encoder_rerank",
+    "context": {
+        "trace_id": "0x579d1e28fd836618e295c4875ae37bf8",
+        "span_id": "0x9fb99bc2c1413f00",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe2cea7720ed830d0",
+    "start_time": "2026-12-13T06:55:42.797402Z",
+    "end_time": "2026-12-13T06:55:42.858974Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 61.54339201748371
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.request",
+    "context": {
+        "trace_id": "0x579d1e28fd836618e295c4875ae37bf8",
+        "span_id": "0xe2cea7720ed830d0",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T06:55:42.770188Z",
+    "end_time": "2026-12-13T06:55:42.859226Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "How can I recover a locked account?",
+        "rag.pipeline": "vector_bm25_rrf_reranker",
+        "rag.document_count": 20,
+        "rag.vector_candidates": 10,
+        "rag.bm25_candidates": 10,
+        "rag.final_candidates": 10,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Top result: account_lockout.md
+
+Query: What should I do with a suspicious email?
+{
+    "name": "rag.vector_search",
+    "context": {
+        "trace_id": "0xaff580c454150103eb0cfcf21acdfd7b",
+        "span_id": "0xdc4692e91e252f6a",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2222110b9795748a",
+    "start_time": "2026-12-13T06:55:42.859458Z",
+    "end_time": "2026-12-13T06:55:42.897596Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 38.10797800542787
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.bm25_search",
+    "context": {
+        "trace_id": "0xaff580c454150103eb0cfcf21acdfd7b",
+        "span_id": "0xbc82b7f190f8f8db",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2222110b9795748a",
+    "start_time": "2026-12-13T06:55:42.898888Z",
+    "end_time": "2026-12-13T06:55:42.899078Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.1733470126055181
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.rrf_fusion",
+    "context": {
+        "trace_id": "0xaff580c454150103eb0cfcf21acdfd7b",
+        "span_id": "0x245b11f40b4d841e",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2222110b9795748a",
+    "start_time": "2026-12-13T06:55:42.899231Z",
+    "end_time": "2026-12-13T06:55:42.899258Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.014520017430186272
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.cross_encoder_rerank",
+    "context": {
+        "trace_id": "0xaff580c454150103eb0cfcf21acdfd7b",
+        "span_id": "0xde2724f20acdfb53",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2222110b9795748a",
+    "start_time": "2026-12-13T06:55:42.899375Z",
+    "end_time": "2026-12-13T06:55:42.961393Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 61.98904800112359
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.request",
+    "context": {
+        "trace_id": "0xaff580c454150103eb0cfcf21acdfd7b",
+        "span_id": "0x2222110b9795748a",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T06:55:42.859413Z",
+    "end_time": "2026-12-13T06:55:42.961637Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "What should I do with a suspicious email?",
+        "rag.pipeline": "vector_bm25_rrf_reranker",
+        "rag.document_count": 20,
+        "rag.vector_candidates": 10,
+        "rag.bm25_candidates": 10,
+        "rag.final_candidates": 10,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Top result: email_security.md
+
+Query: What is required for VPN access?
+{
+    "name": "rag.vector_search",
+    "context": {
+        "trace_id": "0x7d911da5405cae52e59940774990c491",
+        "span_id": "0x58fd402bbfa3fa8d",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcd5c18a1ed9b5239",
+    "start_time": "2026-12-13T06:55:42.961867Z",
+    "end_time": "2026-12-13T06:55:42.994433Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 32.54414498223923
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.bm25_search",
+    "context": {
+        "trace_id": "0x7d911da5405cae52e59940774990c491",
+        "span_id": "0x841e157dfe995de5",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcd5c18a1ed9b5239",
+    "start_time": "2026-12-13T06:55:42.994612Z",
+    "end_time": "2026-12-13T06:55:42.994713Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.09072700049728155
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.rrf_fusion",
+    "context": {
+        "trace_id": "0x7d911da5405cae52e59940774990c491",
+        "span_id": "0x01ed34ae66738e2f",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcd5c18a1ed9b5239",
+    "start_time": "2026-12-13T06:55:42.994801Z",
+    "end_time": "2026-12-13T06:55:42.994818Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.010331976227462292
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.cross_encoder_rerank",
+    "context": {
+        "trace_id": "0x7d911da5405cae52e59940774990c491",
+        "span_id": "0xfee65e91615c1c2a",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcd5c18a1ed9b5239",
+    "start_time": "2026-12-13T06:55:42.994886Z",
+    "end_time": "2026-12-13T06:55:43.051392Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 56.47859099553898
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.request",
+    "context": {
+        "trace_id": "0x7d911da5405cae52e59940774990c491",
+        "span_id": "0xcd5c18a1ed9b5239",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T06:55:42.961824Z",
+    "end_time": "2026-12-13T06:55:43.051627Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "What is required for VPN access?",
+        "rag.pipeline": "vector_bm25_rrf_reranker",
+        "rag.document_count": 20,
+        "rag.vector_candidates": 10,
+        "rag.bm25_candidates": 10,
+        "rag.final_candidates": 10,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Top result: vpn_access.md
+
+Query: How should I report a security incident?
+{
+    "name": "rag.vector_search",
+    "context": {
+        "trace_id": "0xeed400f92d855c25640cddc9a7aea834",
+        "span_id": "0xb327a8b582d66d07",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x711900c566e602d7",
+    "start_time": "2026-12-13T06:55:43.051861Z",
+    "end_time": "2026-12-13T06:55:43.082299Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 30.41467600269243
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.bm25_search",
+    "context": {
+        "trace_id": "0xeed400f92d855c25640cddc9a7aea834",
+        "span_id": "0x04c5e9c5b35b8325",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x711900c566e602d7",
+    "start_time": "2026-12-13T06:55:43.082483Z",
+    "end_time": "2026-12-13T06:55:43.082592Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.09881998994387686
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.rrf_fusion",
+    "context": {
+        "trace_id": "0xeed400f92d855c25640cddc9a7aea834",
+        "span_id": "0x87a07db653be46e8",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x711900c566e602d7",
+    "start_time": "2026-12-13T06:55:43.082678Z",
+    "end_time": "2026-12-13T06:55:43.082694Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.008496979717165232
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.cross_encoder_rerank",
+    "context": {
+        "trace_id": "0xeed400f92d855c25640cddc9a7aea834",
+        "span_id": "0xb335d5a9f204d388",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x711900c566e602d7",
+    "start_time": "2026-12-13T06:55:43.082759Z",
+    "end_time": "2026-12-13T06:55:43.139784Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 57.003653986612335
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.request",
+    "context": {
+        "trace_id": "0xeed400f92d855c25640cddc9a7aea834",
+        "span_id": "0x711900c566e602d7",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T06:55:43.051818Z",
+    "end_time": "2026-12-13T06:55:43.139992Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "How should I report a security incident?",
+        "rag.pipeline": "vector_bm25_rrf_reranker",
+        "rag.document_count": 20,
+        "rag.vector_candidates": 10,
+        "rag.bm25_candidates": 10,
+        "rag.final_candidates": 10,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Top result: incident_reporting.md
+
+Query: What is required before installing software?
+{
+    "name": "rag.vector_search",
+    "context": {
+        "trace_id": "0x83e9eb399a1f2a316a1c37228db79915",
+        "span_id": "0xfcb7d85a497a1ead",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x847130c2b0aa7ec5",
+    "start_time": "2026-12-13T06:55:43.140162Z",
+    "end_time": "2026-12-13T06:55:43.164423Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 24.24158697249368
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.bm25_search",
+    "context": {
+        "trace_id": "0x83e9eb399a1f2a316a1c37228db79915",
+        "span_id": "0x45bc800ac72b3d17",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x847130c2b0aa7ec5",
+    "start_time": "2026-12-13T06:55:43.164602Z",
+    "end_time": "2026-12-13T06:55:43.164720Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.10719199781306088
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.rrf_fusion",
+    "context": {
+        "trace_id": "0x83e9eb399a1f2a316a1c37228db79915",
+        "span_id": "0x2995c6019792d9fb",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x847130c2b0aa7ec5",
+    "start_time": "2026-12-13T06:55:43.164810Z",
+    "end_time": "2026-12-13T06:55:43.164828Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 0.010329997166991234
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.cross_encoder_rerank",
+    "context": {
+        "trace_id": "0x83e9eb399a1f2a316a1c37228db79915",
+        "span_id": "0x4ebd4680364f6250",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x847130c2b0aa7ec5",
+    "start_time": "2026-12-13T06:55:43.164909Z",
+    "end_time": "2026-12-13T06:55:43.215523Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "stage.status": "success",
+        "stage.duration_ms": 50.592639978276566
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "rag.request",
+    "context": {
+        "trace_id": "0x83e9eb399a1f2a316a1c37228db79915",
+        "span_id": "0x847130c2b0aa7ec5",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-13T06:55:43.140133Z",
+    "end_time": "2026-12-13T06:55:43.215720Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "rag.query": "What is required before installing software?",
+        "rag.pipeline": "vector_bm25_rrf_reranker",
+        "rag.document_count": 20,
+        "rag.vector_candidates": 10,
+        "rag.bm25_candidates": 10,
+        "rag.final_candidates": 10,
+        "rag.status": "success"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.46.1",
+            "service.instance.id": "0d66b293-4123-4892-a23c-a6f402b41df3",
+            "service.name": "helpdesk-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "local"
+        },
+        "schema_url": ""
+    }
+}
+Top result: software_installation.md

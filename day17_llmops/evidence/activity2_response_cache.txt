@@ -1,0 +1,25 @@
+DAY 17 - RESPONSE CACHE TEST
+==================================================
+
+Run: 1
+Cache: MISS
+Execution time: 4503.15 ms
+Answer preview: Based on the policy context, here is the answer to the user's question:
+
+If your account is locked, you should contact the IT service desk to request account recovery, as stated in the policy: "Users 
+
+Run: 2
+Cache: HIT
+Execution time: 0.00 ms
+Answer preview: Based on the policy context, here is the answer to the user's question:
+
+If your account is locked, you should contact the IT service desk to request account recovery, as stated in the policy: "Users 
+
+Run: 3
+Cache: HIT
+Execution time: 0.00 ms
+Answer preview: Based on the policy context, here is the answer to the user's question:
+
+If your account is locked, you should contact the IT service desk to request account recovery, as stated in the policy: "Users 
+
+Response cache test completed.

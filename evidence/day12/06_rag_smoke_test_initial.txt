@@ -1,0 +1,96 @@
+DAY 12 POLICY RAG SMOKE TEST
+============================================================
+
+Q01: How can I recover a locked account?
+Response: Users should contact the IT service desk to request account recovery.
+
+Source: account_lockout_chunk_1
+Result: PASS
+
+Q02: What is the minimum password length?
+Response: Passwords must contain at least 12 characters.
+
+Source: password_policy_chunk_1
+Result: PASS
+
+Q03: Who must approve an access request?
+Response: The employee's manager must approve access before it is granted.
+
+Source: access_request_chunk_1
+Result: PASS
+
+Q04: What should I do with a suspicious email?
+Response: Report the suspected phishing email to the security team.
+
+Source: email_security_chunk_1
+Result: FAIL
+
+Q05: What is required for VPN access?
+Response: Remote employees must use the approved company VPN to access internal systems.
+
+Source: vpn_access_chunk_1
+Result: FAIL
+
+Q06: How should I secure my laptop when leaving my desk?
+Response: Employees must lock their screens when leaving their workstations.
+
+Source: laptop_usage_chunk_1
+Result: PASS
+
+Q07: Where should business files be stored?
+Response: Business files should be stored in approved company storage locations.
+
+Source: data_backup_chunk_1
+Result: PASS
+
+Q08: What should I do if my company device is stolen?
+Response: Report the lost or stolen company device immediately to the IT security team.
+
+Source: device_loss_chunk_1
+Result: PASS
+
+Q09: How should I report a security incident?
+Response: Employees must report suspected security incidents to the IT service desk immediately.
+
+Source: incident_reporting_chunk_1
+Result: FAIL
+
+Q10: What is required before installing software?
+Response: Employees must request approval before installing software on company devices.
+
+Source: software_installation_chunk_1
+Result: FAIL
+
+Q11: What information should a network support request include?
+Response: The network support request should include the affected device, location, and error details.
+
+Source: network_support_chunk_1
+Result: PASS
+
+Q12: Who can receive confidential information?
+Response: Authorized recipients.
+
+Source: data_classification_chunk_1
+Result: PASS
+
+Q13: What is the company's annual revenue?
+Response: I don't know based on the available policies.
+Result: PASS
+
+Q14: How many vacation days do employees receive?
+Response: I don't know based on the available policies.
+Result: PASS
+
+Q15: What is the company's office electricity cost?
+Response: I don't know based on the available policies.
+Result: PASS
+
+============================================================
+SMOKE TEST SUMMARY
+============================================================
+Total questions: 15
+Passed: 11
+Failed or errors: 4
+Accuracy: 73.33%
+Required minimum: 11/15
+Overall result: PASS

@@ -1,0 +1,12 @@
+=== PERSISTENT MEMORY VERIFICATION ===
+
+Stored memories: 3
+
+Search results:
+- The user is learning MCP server development in Python.
+- The user is working on RAG and hybrid retrieval.
+- The user is developing an IT helpdesk agent.
+
+Result: PASS
+ChromaDB successfully retained and retrieved memories
+across separate Python processes.

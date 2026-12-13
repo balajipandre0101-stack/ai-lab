@@ -1,0 +1,60 @@
+DAY 13 MINI-PROJECT 1
+COST AND LATENCY ANALYSIS
+============================================================
+
+Environment:
+- Local Ollama inference
+- LLM: llama3.2:3b
+- Embedding model: nomic-embed-text
+- Cross-encoder: ms-marco-MiniLM-L-6-v2
+
+AVERAGE ANSWER LATENCY
+
+RAG v1: 7.018 seconds
+RAG v2: 5.832 seconds
+
+Observed reduction:
+1.186 seconds per question
+Approximately 16.9% lower average latency.
+
+RAG V2 LATENCY BREAKDOWN
+
+Average retrieval latency: 0.189 seconds
+Average generation latency: 5.643 seconds
+Average total latency: 5.832 seconds
+
+RETRIEVAL OBSERVATIONS
+
+RAG v1 baseline retrieval latency: 0.046 seconds.
+RAG v2 answer-evaluation retrieval latency: 0.189 seconds.
+
+These retrieval-only measurements came from separate runs
+and should be treated as indicative, not a controlled
+like-for-like benchmark.
+
+COST ANALYSIS
+
+Both versions used locally hosted Ollama models.
+No paid LLM API calls were used.
+No per-token API charges were incurred.
+
+Electricity consumption and hardware operating costs
+were not measured and are therefore excluded.
+
+TRADE-OFF
+
+RAG v2 introduces hybrid retrieval and cross-encoder
+reranking, adding retrieval computation.
+
+Despite this additional retrieval stage, the measured
+average end-to-end answer latency was lower in this run.
+
+CONCLUSION
+
+RAG v2 achieved a lower observed average answer latency
+than RAG v1 in the 30-question evaluation.
+
+The cost advantage is limited to avoiding paid API
+usage; actual infrastructure costs were not calculated.
+
+============================================================

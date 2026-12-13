@@ -1,0 +1,129 @@
+
+--- EMBEDDING SUMMARY ---
+Total sentences: 20
+Total embeddings: 20
+Embedding dimensions: 768
+
+--- COSINE SIMILARITY MATRIX ---
+[[1.    0.776 0.647 0.646 0.567 0.559 0.439 0.466 0.394 0.419 0.386 0.388
+  0.437 0.407 0.446 0.485 0.703 0.458 0.454 0.425]
+ [0.776 1.    0.559 0.583 0.553 0.519 0.416 0.501 0.366 0.369 0.334 0.343
+  0.404 0.368 0.427 0.465 0.707 0.451 0.415 0.446]
+ [0.647 0.559 1.    0.565 0.508 0.45  0.395 0.456 0.439 0.44  0.369 0.44
+  0.482 0.415 0.517 0.445 0.518 0.531 0.425 0.367]
+ [0.646 0.583 0.565 1.    0.372 0.352 0.307 0.335 0.337 0.383 0.294 0.329
+  0.312 0.278 0.378 0.445 0.475 0.354 0.335 0.384]
+ [0.567 0.553 0.508 0.372 1.    0.684 0.602 0.646 0.387 0.518 0.38  0.363
+  0.491 0.383 0.391 0.481 0.53  0.43  0.456 0.447]
+ [0.559 0.519 0.45  0.352 0.684 1.    0.573 0.536 0.377 0.424 0.337 0.347
+  0.501 0.385 0.461 0.482 0.544 0.429 0.434 0.38 ]
+ [0.439 0.416 0.395 0.307 0.602 0.573 1.    0.658 0.345 0.433 0.373 0.37
+  0.412 0.31  0.412 0.453 0.458 0.38  0.379 0.434]
+ [0.466 0.501 0.456 0.335 0.646 0.536 0.658 1.    0.386 0.504 0.414 0.461
+  0.477 0.369 0.441 0.482 0.469 0.406 0.427 0.509]
+ [0.394 0.366 0.439 0.337 0.387 0.377 0.345 0.386 1.    0.562 0.544 0.528
+  0.517 0.432 0.415 0.436 0.394 0.433 0.505 0.456]
+ [0.419 0.369 0.44  0.383 0.518 0.424 0.433 0.504 0.562 1.    0.514 0.522
+  0.474 0.398 0.472 0.538 0.388 0.375 0.451 0.524]
+ [0.386 0.334 0.369 0.294 0.38  0.337 0.373 0.414 0.544 0.514 1.    0.683
+  0.435 0.373 0.483 0.424 0.367 0.429 0.631 0.642]
+ [0.388 0.343 0.44  0.329 0.363 0.347 0.37  0.461 0.528 0.522 0.683 1.
+  0.431 0.344 0.482 0.431 0.344 0.388 0.447 0.486]
+ [0.437 0.404 0.482 0.312 0.491 0.501 0.412 0.477 0.517 0.474 0.435 0.431
+  1.    0.619 0.416 0.488 0.458 0.506 0.51  0.433]
+ [0.407 0.368 0.415 0.278 0.383 0.385 0.31  0.369 0.432 0.398 0.373 0.344
+  0.619 1.    0.368 0.407 0.434 0.503 0.396 0.376]
+ [0.446 0.427 0.517 0.378 0.391 0.461 0.412 0.441 0.415 0.472 0.483 0.482
+  0.416 0.368 1.    0.625 0.475 0.414 0.399 0.423]
+ [0.485 0.465 0.445 0.445 0.481 0.482 0.453 0.482 0.436 0.538 0.424 0.431
+  0.488 0.407 0.625 1.    0.498 0.396 0.384 0.398]
+ [0.703 0.707 0.518 0.475 0.53  0.544 0.458 0.469 0.394 0.388 0.367 0.344
+  0.458 0.434 0.475 0.498 1.    0.688 0.43  0.409]
+ [0.458 0.451 0.531 0.354 0.43  0.429 0.38  0.406 0.433 0.375 0.429 0.388
+  0.506 0.503 0.414 0.396 0.688 1.    0.433 0.407]
+ [0.454 0.415 0.425 0.335 0.456 0.434 0.379 0.427 0.505 0.451 0.631 0.447
+  0.51  0.396 0.399 0.384 0.43  0.433 1.    0.519]
+ [0.425 0.446 0.367 0.384 0.447 0.38  0.434 0.509 0.456 0.524 0.642 0.486
+  0.433 0.376 0.423 0.398 0.409 0.407 0.519 1.   ]]
+
+--- NEAREST NEIGHBOURS ---
+
+Sentence 1: The customer requested a refund for a failed payment.
+Nearest neighbour: The customer wants reimbursement for the cancelled order.
+Cosine similarity: 0.7759
+
+Sentence 2: The customer wants reimbursement for the cancelled order.
+Nearest neighbour: The customer requested a refund for a failed payment.
+Cosine similarity: 0.7759
+
+Sentence 3: The payment was successfully processed.
+Nearest neighbour: The customer requested a refund for a failed payment.
+Cosine similarity: 0.6466
+
+Sentence 4: The bank rejected the transaction.
+Nearest neighbour: The customer requested a refund for a failed payment.
+Cosine similarity: 0.6457
+
+Sentence 5: The employee applied for annual leave.
+Nearest neighbour: The staff member requested vacation days.
+Cosine similarity: 0.6839
+
+Sentence 6: The staff member requested vacation days.
+Nearest neighbour: The employee applied for annual leave.
+Cosine similarity: 0.6839
+
+Sentence 7: The HR department manages employee attendance.
+Nearest neighbour: The company provides health insurance to employees.
+Cosine similarity: 0.6584
+
+Sentence 8: The company provides health insurance to employees.
+Nearest neighbour: The HR department manages employee attendance.
+Cosine similarity: 0.6584
+
+Sentence 9: Python is a popular programming language.
+Nearest neighbour: Java is used for enterprise application development.
+Cosine similarity: 0.5621
+
+Sentence 10: Java is used for enterprise application development.
+Nearest neighbour: Python is a popular programming language.
+Cosine similarity: 0.5621
+
+Sentence 11: Machine learning helps computers learn from data.
+Nearest neighbour: Artificial intelligence enables machines to perform intelligent tasks.
+Cosine similarity: 0.6834
+
+Sentence 12: Artificial intelligence enables machines to perform intelligent tasks.
+Nearest neighbour: Machine learning helps computers learn from data.
+Cosine similarity: 0.6834
+
+Sentence 13: The weather is sunny and warm today.
+Nearest neighbour: Heavy rainfall is expected tomorrow.
+Cosine similarity: 0.6194
+
+Sentence 14: Heavy rainfall is expected tomorrow.
+Nearest neighbour: The weather is sunny and warm today.
+Cosine similarity: 0.6194
+
+Sentence 15: The IT team resolved the network connectivity issue.
+Nearest neighbour: The internet connection is unavailable in the office.
+Cosine similarity: 0.6253
+
+Sentence 16: The internet connection is unavailable in the office.
+Nearest neighbour: The IT team resolved the network connectivity issue.
+Cosine similarity: 0.6253
+
+Sentence 17: The customer complained about a delayed delivery.
+Nearest neighbour: The customer wants reimbursement for the cancelled order.
+Cosine similarity: 0.7066
+
+Sentence 18: The package arrived later than the expected date.
+Nearest neighbour: The customer complained about a delayed delivery.
+Cosine similarity: 0.6876
+
+Sentence 19: The student is learning data science.
+Nearest neighbour: Machine learning helps computers learn from data.
+Cosine similarity: 0.6306
+
+Sentence 20: Data analysis helps businesses make better decisions.
+Nearest neighbour: Machine learning helps computers learn from data.
+Cosine similarity: 0.6417

@@ -1,0 +1,23 @@
+DAY 11 - FINAL MODEL COMPARISON
+Test tickets: 21
+LLM model: llama3.2:3b
+ML model: TF-IDF + Logistic Regression
+LLM direct API cost: $0 (local Ollama; hardware excluded)
+Cost per 1,000 LLM tickets: $0 direct API cost
+
+--- COMPARISON RESULTS ---
+
+Zero-shot LLM
+Accuracy: 0.9524
+Macro F1: 0.9521
+p95 inference latency: 2.9238 seconds
+
+Few-shot LLM
+Accuracy: 0.9524
+Macro F1: 0.9521
+p95 inference latency: 3.0629 seconds
+
+TF-IDF + Logistic Regression
+Accuracy: 0.9524
+Macro F1: 0.9521
+p95 inference latency: 0.0007 seconds

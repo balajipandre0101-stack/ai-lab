@@ -10,7 +10,33 @@ wheels/
 .venv
 # Environment variables and secrets
 .env
-
+.env.*
+.env*
+!.env.example
 # Test and lint caches
 .pytest_cache/
 .ruff_cache/
+# Local databases and generated model files
+*.db
+*.sqlite
+*.sqlite3
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.safetensors
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Local editor and coverage files
+.DS_Store
+.coverage
+htmlcov/
+
+# Generated vector databases and caches
+**/chroma_db/
+**/rag_db/
+**/response_cache.json
+**/embedding_cache.json

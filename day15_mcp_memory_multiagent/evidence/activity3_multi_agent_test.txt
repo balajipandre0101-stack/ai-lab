@@ -1,0 +1,32 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+=== MULTI-AGENT SUPERVISOR TEST ===
+
+Scenario 1: How can I recover a locked account?
+Initializing Day 13 RAG components...
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 19588.22it/s]
+Loaded 20 policy documents.
+Selected worker: research
+Result: Research results from Day 13 hybrid retrieval:
+1. account_lockout.md | Score: 4.4885
+# Account Lockout  ## Policy Details  An account is temporarily locked after five consecutive failed login attempts. Users should contact the IT service desk to request account recovery.  ## Document Information  - Policy ID: POL-002 - Section: Account Lockout 
+2. device_loss.md | Score: -10.3014
+# Lost Device Policy  ## Policy Details  A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.  ## Document Information  - Policy ID: POL-010 - Section: Lost Device Policy 
+3. password_policy.md | Score: -11.3172
+# Password Policy  ## Policy Details  Passwords must contain at least 12 characters. Users should never share passwords. Passwords must be changed immediately if compromise is suspected.  ## Document Information  - Policy ID: POL-001 - Section: Password Policy 
+Routing log: ['Supervisor selected: research', 'Research worker executed Day 13 hybrid RAG retrieval']
+
+Scenario 2: Calculate 25 * 4
+Selected worker: math
+Result: Calculation: 25 * 4 = 100
+Routing log: ['Supervisor selected: math', 'Math worker executed']
+
+Scenario 3: What is the password reset policy?
+Selected worker: research
+Result: Research results from Day 13 hybrid retrieval:
+1. password_policy.md | Score: 0.7774
+# Password Policy  ## Policy Details  Passwords must contain at least 12 characters. Users should never share passwords. Passwords must be changed immediately if compromise is suspected.  ## Document Information  - Policy ID: POL-001 - Section: Password Policy 
+2. account_lockout.md | Score: -8.1709
+# Account Lockout  ## Policy Details  An account is temporarily locked after five consecutive failed login attempts. Users should contact the IT service desk to request account recovery.  ## Document Information  - Policy ID: POL-002 - Section: Account Lockout 
+3. device_loss.md | Score: -9.4376
+# Lost Device Policy  ## Policy Details  A lost or stolen company device must be reported immediately to the IT security team so that access can be restricted.  ## Document Information  - Policy ID: POL-010 - Section: Lost Device Policy 
+Routing log: ['Supervisor selected: research', 'Research worker executed Day 13 hybrid RAG retrieval']

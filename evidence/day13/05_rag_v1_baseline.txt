@@ -1,0 +1,72 @@
+DAY 13 MINI-PROJECT 1 - RAG V1 BASELINE
+============================================================
+Total queries: 30
+Hit Rate@3: 1.000 (30/30)
+Hit Rate@5: 1.000 (30/30)
+MRR@5: 0.933
+Precision@5: 0.200
+Recall@5: 1.000
+Average retrieval latency: 0.046s
+
+INDIVIDUAL QUERY RESULTS
+------------------------------------------------------------
+Q01 | Expected: password_policy.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.359s
+  Retrieved: ['password_policy.md', 'vpn_access.md', 'email_security.md', 'account_lockout.md', 'access_request.md']
+Q02 | Expected: password_policy.md | Rank: 2 | Reciprocal Rank: 0.500 | Latency: 0.038s
+  Retrieved: ['email_security.md', 'password_policy.md', 'account_lockout.md', 'incident_reporting.md', 'device_loss.md']
+Q03 | Expected: access_request.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.035s
+  Retrieved: ['access_request.md', 'employee_onboarding.md', 'vpn_access.md', 'employee_offboarding.md', 'software_installation.md']
+Q04 | Expected: access_request.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.034s
+  Retrieved: ['access_request.md', 'vpn_access.md', 'employee_onboarding.md', 'software_installation.md', 'employee_offboarding.md']
+Q05 | Expected: data_backup.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.034s
+  Retrieved: ['data_backup.md', 'meeting_security.md', 'data_classification.md', 'laptop_usage.md', 'software_installation.md']
+Q06 | Expected: data_backup.md | Rank: 2 | Reciprocal Rank: 0.500 | Latency: 0.035s
+  Retrieved: ['laptop_usage.md', 'data_backup.md', 'remote_work.md', 'software_installation.md', 'employee_onboarding.md']
+Q07 | Expected: data_classification.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.030s
+  Retrieved: ['data_classification.md', 'meeting_security.md', 'vpn_access.md', 'data_backup.md', 'remote_work.md']
+Q08 | Expected: device_loss.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.037s
+  Retrieved: ['device_loss.md', 'hardware_repair.md', 'incident_reporting.md', 'remote_work.md', 'laptop_usage.md']
+Q09 | Expected: device_loss.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.036s
+  Retrieved: ['device_loss.md', 'laptop_usage.md', 'data_backup.md', 'incident_reporting.md', 'hardware_repair.md']
+Q10 | Expected: email_security.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.032s
+  Retrieved: ['email_security.md', 'incident_reporting.md', 'meeting_security.md', 'remote_work.md', 'employee_offboarding.md']
+Q11 | Expected: email_security.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.033s
+  Retrieved: ['email_security.md', 'incident_reporting.md', 'device_loss.md', 'data_classification.md', 'software_support.md']
+Q12 | Expected: employee_offboarding.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.035s
+  Retrieved: ['employee_offboarding.md', 'employee_onboarding.md', 'access_request.md', 'laptop_usage.md', 'vpn_access.md']
+Q13 | Expected: employee_onboarding.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.037s
+  Retrieved: ['employee_onboarding.md', 'access_request.md', 'software_installation.md', 'employee_offboarding.md', 'vpn_access.md']
+Q14 | Expected: hardware_repair.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.035s
+  Retrieved: ['hardware_repair.md', 'incident_reporting.md', 'software_support.md', 'device_loss.md', 'printer_support.md']
+Q15 | Expected: hardware_repair.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.033s
+  Retrieved: ['hardware_repair.md', 'remote_work.md', 'software_installation.md', 'device_loss.md', 'employee_offboarding.md']
+Q16 | Expected: incident_reporting.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.034s
+  Retrieved: ['incident_reporting.md', 'email_security.md', 'device_loss.md', 'meeting_security.md', 'hardware_repair.md']
+Q17 | Expected: incident_reporting.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.029s
+  Retrieved: ['incident_reporting.md', 'data_classification.md', 'software_support.md', 'device_loss.md', 'email_security.md']
+Q18 | Expected: laptop_usage.md | Rank: 2 | Reciprocal Rank: 0.500 | Latency: 0.033s
+  Retrieved: ['employee_offboarding.md', 'laptop_usage.md', 'employee_onboarding.md', 'remote_work.md', 'hardware_repair.md']
+Q19 | Expected: meeting_security.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.035s
+  Retrieved: ['meeting_security.md', 'employee_onboarding.md', 'service_desk.md', 'access_request.md', 'employee_offboarding.md']
+Q20 | Expected: meeting_security.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.031s
+  Retrieved: ['meeting_security.md', 'email_security.md', 'data_classification.md', 'vpn_access.md', 'access_request.md']
+Q21 | Expected: network_support.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.041s
+  Retrieved: ['network_support.md', 'incident_reporting.md', 'software_support.md', 'hardware_repair.md', 'printer_support.md']
+Q22 | Expected: network_support.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.032s
+  Retrieved: ['network_support.md', 'incident_reporting.md', 'software_support.md', 'printer_support.md', 'data_classification.md']
+Q23 | Expected: remote_work.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.041s
+  Retrieved: ['remote_work.md', 'vpn_access.md', 'laptop_usage.md', 'meeting_security.md', 'employee_offboarding.md']
+Q24 | Expected: vpn_access.md | Rank: 2 | Reciprocal Rank: 0.500 | Latency: 0.042s
+  Retrieved: ['remote_work.md', 'vpn_access.md', 'employee_onboarding.md', 'access_request.md', 'employee_offboarding.md']
+Q25 | Expected: vpn_access.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.034s
+  Retrieved: ['vpn_access.md', 'password_policy.md', 'meeting_security.md', 'email_security.md', 'remote_work.md']
+Q26 | Expected: printer_support.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.031s
+  Retrieved: ['printer_support.md', 'incident_reporting.md', 'hardware_repair.md', 'software_support.md', 'device_loss.md']
+Q27 | Expected: printer_support.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.036s
+  Retrieved: ['printer_support.md', 'software_support.md', 'incident_reporting.md', 'hardware_repair.md', 'network_support.md']
+Q28 | Expected: software_support.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.035s
+  Retrieved: ['software_support.md', 'incident_reporting.md', 'printer_support.md', 'software_installation.md', 'network_support.md']
+Q29 | Expected: software_installation.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.037s
+  Retrieved: ['software_installation.md', 'employee_onboarding.md', 'laptop_usage.md', 'vpn_access.md', 'access_request.md']
+Q30 | Expected: service_desk.md | Rank: 1 | Reciprocal Rank: 1.000 | Latency: 0.034s
+  Retrieved: ['service_desk.md', 'access_request.md', 'software_support.md', 'network_support.md', 'printer_support.md']

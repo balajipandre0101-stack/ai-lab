@@ -1,0 +1,36 @@
+
+--- Prompt Chaining ---
+Step 1: Request summary: My laptop has a network error.
+Step 2: Recommended action based on: Request summary: My laptop has a network error.
+
+Routing result:
+
+--- Routing ---
+Selected route: billing
+Billing team handles: I need a refund for my invoice.
+
+Parallel results:
+
+--- Parallelization ---
+Billing analysis started
+Technical analysis started
+Billing analysis completed: My laptop has a network error.
+Technical analysis completed: My laptop has a network error.
+Billing analysis completed: My laptop has a network error.
+
+--- Routing ---
+Selected route: technical
+Technical team handles: My laptop is not starting.
+
+--- Routing ---
+Selected route: other
+General support handles: I need general information about office timings.
+Technical analysis completed: My laptop has a network error.
+
+--- Routing ---
+Selected route: technical
+Technical team handles: My laptop is not starting.
+
+--- Routing ---
+Selected route: other
+General support handles: I need general information about office timings.

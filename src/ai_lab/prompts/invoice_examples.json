@@ -1,0 +1,36 @@
+
+[
+  {
+    "currency": "INR",
+    "input": "Invoice Number: INV-1001\nVendor: ABC Technologies\nDate: 2026-12-01\nCurrency: INR\nTotal Amount: 1500",
+    "output": {
+      "invoice_number": "INV-1001",
+      "vendor_name": "ABC Technologies",
+      "invoice_date": "2026-12-01",
+      "currency": "INR",
+      "total_amount": 1500
+    }
+  },
+  {
+    "currency": "USD",
+    "input": "Invoice Number: US-2001\nVendor: Global Systems\nDate: 2026-11-15\nCurrency: USD\nTotal Amount: 250",
+    "output": {
+      "invoice_number": "US-2001",
+      "vendor_name": "Global Systems",
+      "invoice_date": "2026-11-15",
+      "currency": "USD",
+      "total_amount": 250
+    }
+  },
+  {
+    "currency": "EUR",
+    "input": "Invoice Number: EU-3001\nVendor: Euro Solutions\nDate: 2026-10-20\nCurrency: EUR\nTotal Amount: 450",
+    "output": {
+      "invoice_number": "EU-3001",
+      "vendor_name": "Euro Solutions",
+      "invoice_date": "2026-10-20",
+      "currency": "EUR",
+      "total_amount": 450
+    }
+  }
+]

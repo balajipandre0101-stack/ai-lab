@@ -1,0 +1,20 @@
+DAY 18 - FASTAPI VALIDATION
+
+GET /health
+Status: HTTP 200 OK
+Response:
+{"status":"healthy","service":"AI Lab RAG API"}
+
+POST /ask
+Question: What is the password reset policy?
+Status: HTTP 200 OK
+
+Response:
+RAG service returned relevant password policy text.
+Source: password_policy_chunk_1
+
+Validation:
+- FastAPI startup successful.
+- Health endpoint successful.
+- Ask endpoint successful.
+- Existing RAG pipeline integrated successfully.

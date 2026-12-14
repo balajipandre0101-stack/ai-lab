@@ -1,0 +1,31 @@
+DAY 18 - DOCKER DEPLOYMENT VALIDATION
+
+Docker image:
+ai-lab-rag:day18
+
+Container startup:
+Successful
+Uvicorn running on port 8000.
+
+GET /health:
+HTTP 200 OK
+Status: healthy
+
+POST /ask:
+HTTP 200 OK
+Question: What is the password reset policy?
+Result: Relevant password policy content retrieved.
+Source: password_policy_chunk_1
+
+Validation:
+- Docker image built successfully.
+- FastAPI application runs inside Docker.
+- Host-to-container API access successful.
+- Container connects to local Ollama.
+- ChromaDB database accessible.
+- RAG endpoint responds successfully.
+
+Note:
+The generated answer contains an "I don't know" prefix despite
+including relevant policy text. This is an answer-quality issue
+for separate evaluation.

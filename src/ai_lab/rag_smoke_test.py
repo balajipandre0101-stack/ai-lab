@@ -1,6 +1,6 @@
 """Run a 15-question smoke test for the Day 12 policy RAG system."""
 
-from src.ai_lab.rag import answer
+from ai_lab.rag import answer
 
 REFUSAL = "I don't know based on the available policies."
 

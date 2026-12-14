@@ -1,0 +1,16 @@
+**
+!pyproject.toml
+!uv.lock
+
+!src/
+!src/**
+
+!data/
+!data/day12/
+!data/day12/rag_db/
+!data/day12/rag_db/**
+
+!day18_deployment_reliability/
+!day18_deployment_reliability/app/
+!day18_deployment_reliability/app/**
+!requirements-docker.txt

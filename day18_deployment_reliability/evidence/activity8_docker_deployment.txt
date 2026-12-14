@@ -1,0 +1,35 @@
+DAY 18 - DOCKER DEPLOYMENT VALIDATION
+=====================================
+
+Docker image:
+ai-lab-rag:day18
+
+Build:
+Successful.
+
+Container:
+ai-lab-rag-day18
+
+Health endpoint:
+GET /health
+Result: HTTP 200 OK
+Status: healthy
+
+Authenticated RAG endpoint:
+POST /ask
+Result: HTTP 200 OK
+
+Question:
+What is the password reset policy?
+
+Retrieval:
+Correct password policy document retrieved.
+Source: password_policy_chunk_1
+
+Limitation:
+The generated response said "I don't know"
+despite relevant policy text being retrieved.
+Answer generation quality requires improvement.
+
+Status: DOCKER DEPLOYMENT PASSED
+Answer quality: IMPROVEMENT REQUIRED

@@ -1,0 +1,28 @@
+DAY 18 - API AUTHENTICATION VALIDATION
+
+Authentication method:
+API key using X-API-Key request header.
+
+Secret configuration:
+API_KEY supplied through Docker environment variable.
+Secret is not hardcoded in the application or Dockerfile.
+
+Test results:
+1. Missing API key:
+   HTTP 401 Unauthorized
+   Passed
+
+2. Incorrect API key:
+   HTTP 401 Unauthorized
+   Passed
+
+3. Correct API key:
+   HTTP 200 OK
+   RAG response returned successfully
+   Passed
+
+Health endpoint:
+Remains publicly accessible for health monitoring.
+
+Result:
+API-key authentication successfully protects POST /ask.

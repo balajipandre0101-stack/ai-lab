@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/balaji/Desktop/ai-lab/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/balaji/Desktop/ai-lab
+configfile: pyproject.toml
+plugins: langsmith-0.16.12, anyio-4.16.0, platformdirs-4.14.9
+collecting ... collected 6 items
+
+day18_deployment_reliability/tests/test_api.py::test_health_endpoint PASSED [ 16%]
+day18_deployment_reliability/tests/test_api.py::test_missing_api_key_returns_401 PASSED [ 33%]
+day18_deployment_reliability/tests/test_api.py::test_invalid_api_key_returns_401 PASSED [ 50%]
+day18_deployment_reliability/tests/test_api.py::test_valid_request_returns_answer PASSED [ 66%]
+day18_deployment_reliability/tests/test_api.py::test_rate_limit_returns_429 PASSED [ 83%]
+day18_deployment_reliability/tests/test_api.py::test_invalid_question_returns_422 PASSED [100%]
+
+============================== 6 passed in 0.41s ===============================

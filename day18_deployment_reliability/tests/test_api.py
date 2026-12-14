@@ -1,0 +1,98 @@
+"""Day 18 tests for the FastAPI RAG service."""
+
+import pytest
+from fastapi.testclient import TestClient
+
+from day18_deployment_reliability.app import main
+
+
+@pytest.fixture
+def client(monkeypatch):
+    monkeypatch.setattr(main, "API_KEY", "test-secret")
+    main.request_history.clear()
+    main.circuit_breaker.record_success()
+
+    with TestClient(main.app) as test_client:
+        yield test_client
+
+    main.request_history.clear()
+    main.circuit_breaker.record_success()
+
+
+def test_health_endpoint(client):
+    response = client.get("/health")
+
+    assert response.status_code == 200
+    assert response.json()["status"] == "healthy"
+
+
+def test_missing_api_key_returns_401(client):
+    response = client.post(
+        "/ask",
+        json={"question": "What is the password policy?"},
+    )
+
+    assert response.status_code == 401
+
+
+def test_invalid_api_key_returns_401(client):
+    response = client.post(
+        "/ask",
+        headers={"X-API-Key": "wrong-secret"},
+        json={"question": "What is the password policy?"},
+    )
+
+    assert response.status_code == 401
+
+
+def test_valid_request_returns_answer(client, monkeypatch):
+    monkeypatch.setattr(
+        main,
+        "rag_answer",
+        lambda question: "Passwords must contain at least 12 characters.",
+    )
+
+    response = client.post(
+        "/ask",
+        headers={"X-API-Key": "test-secret"},
+        json={"question": "What is the password policy?"},
+    )
+
+    assert response.status_code == 200
+    assert "12 characters" in response.json()["answer"]
+
+
+def test_rate_limit_returns_429(client, monkeypatch):
+    monkeypatch.setattr(
+        main,
+        "rag_answer",
+        lambda question: "Test answer",
+    )
+
+    responses = [
+        client.post(
+            "/ask",
+            headers={"X-API-Key": "test-secret"},
+            json={"question": "What is the password policy?"},
+        )
+        for _ in range(6)
+    ]
+
+    assert [response.status_code for response in responses] == [
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+    ]
+
+
+def test_invalid_question_returns_422(client):
+    response = client.post(
+        "/ask",
+        headers={"X-API-Key": "test-secret"},
+        json={"question": "Hi"},
+    )
+
+    assert response.status_code == 422

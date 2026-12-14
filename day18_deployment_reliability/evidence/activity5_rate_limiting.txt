@@ -1,0 +1,29 @@
+DAY 18 - RATE LIMITING VALIDATION
+================================
+
+Feature:
+Per-client IP rate limiting.
+
+Configuration:
+Maximum requests: 5
+Time window: 60 seconds
+Authentication: API key required
+Rate-limit response: HTTP 429
+
+Test:
+Six concurrent authenticated requests were sent
+from the same client IP.
+
+Results:
+Request 1: HTTP 200
+Request 2: HTTP 200
+Request 3: HTTP 200
+Request 4: HTTP 200
+Request 5: HTTP 200
+Request 6: HTTP 429
+
+Conclusion:
+The API successfully accepted five requests and rejected
+the sixth request within the configured rate-limit window.
+
+Status: PASSED

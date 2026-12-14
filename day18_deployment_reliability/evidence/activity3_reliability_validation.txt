@@ -1,0 +1,27 @@
+DAY 18 - RELIABILITY ENGINEERING VALIDATION
+
+HTTP timeout configuration:
+- Embedding request: 120 seconds
+- Chat request: 180 seconds
+
+Retry implementation:
+- Maximum attempts: 3
+- Exponential backoff
+- Random jitter
+- Retries on timeout and transport errors
+- Retries on HTTP 429 and 5xx responses
+- Does not retry ordinary 4xx client errors
+
+Code validation:
+- Python compilation successful
+- Ruff checks passed
+- Local RAG pipeline test successful
+
+Docker validation:
+- Updated Docker image built successfully
+- Container startup successful
+- GET /health returned HTTP 200
+- POST /ask returned relevant policy content
+
+Result:
+Retry-enabled RAG application runs successfully inside Docker.

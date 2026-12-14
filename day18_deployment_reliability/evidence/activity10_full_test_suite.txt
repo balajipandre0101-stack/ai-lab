@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/balaji/Desktop/ai-lab/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/balaji/Desktop/ai-lab
+configfile: pyproject.toml
+testpaths: tests
+plugins: langsmith-0.16.12, anyio-4.16.0, platformdirs-4.14.9
+collecting ... collected 8 items
+
+tests/test_client.py::test_successful_api_request PASSED                 [ 12%]
+tests/test_client.py::test_server_error_retries_and_succeeds PASSED      [ 25%]
+tests/test_client.py::test_client_error_does_not_retry PASSED            [ 37%]
+tests/test_client.py::test_retries_exhausted_after_server_errors PASSED  [ 50%]
+tests/test_client.py::test_timeout_retries_and_succeeds PASSED           [ 62%]
+tests/test_client.py::test_transport_error_retries_and_succeeds PASSED   [ 75%]
+tests/test_client.py::test_non_object_json_response_is_rejected PASSED   [ 87%]
+tests/test_client.py::test_zero_retries_allows_only_one_attempt PASSED   [100%]
+
+============================== 8 passed in 0.67s ===============================

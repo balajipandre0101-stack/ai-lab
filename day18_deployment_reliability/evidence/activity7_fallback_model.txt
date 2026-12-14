@@ -1,0 +1,35 @@
+DAY 18 - FALLBACK MODEL VALIDATION
+=================================
+
+Primary model: llama3.2:3b
+Fallback model: llama3.2:1b
+
+Test approach:
+Temporarily configured an invalid primary model:
+llama3.2:3b-test-invalid
+
+Test result:
+The primary model returned HTTP 404 Not Found.
+
+Fallback behavior:
+The application caught the primary-model failure and
+attempted the fallback model llama3.2:1b.
+
+Fallback result:
+Fallback execution was confirmed. The fallback model
+generated an irrelevant safety refusal, while the RAG
+pipeline returned the retrieved policy text.
+
+Limitation:
+Fallback invocation passed, but answer quality needs
+further improvement.
+
+Restoration:
+Restored the primary model to llama3.2:3b.
+
+Validation:
+Python compilation passed.
+Ruff checks passed.
+
+Status: FALLBACK EXECUTION PASSED
+Answer quality: IMPROVEMENT REQUIRED

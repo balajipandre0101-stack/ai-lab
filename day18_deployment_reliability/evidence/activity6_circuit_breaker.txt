@@ -1,0 +1,30 @@
+DAY 18 - CIRCUIT BREAKER VALIDATION
+===================================
+
+Configuration:
+Failure threshold: 3
+Recovery timeout: 30 seconds
+
+Test 1: AI service unavailable
+Ollama was temporarily stopped.
+
+Request 1: HTTP 503 - AI service unavailable
+Request 2: HTTP 503 - AI service unavailable
+Request 3: HTTP 503 - AI service unavailable
+
+Test 2: Circuit open
+Request 4: HTTP 503
+Message: AI service circuit is open. Try again later.
+
+Test 3: Recovery
+Ollama was restarted.
+After the recovery timeout, another request was sent.
+
+Recovery request: HTTP 200 OK
+RAG service successfully generated a response.
+
+Conclusion:
+The circuit breaker successfully detects repeated failures,
+blocks further requests, and permits a recovery attempt.
+
+Status: PASSED

@@ -1,5 +1,8 @@
 """Build a simple Retrieval-Augmented Generation (RAG) pipeline."""
 
+import os
+import random
+import time
 from pathlib import Path
 
 import chromadb
@@ -10,9 +13,59 @@ DB_DIR = Path("data/day12/rag_db")
 
 COLLECTION_NAME = "day12_policy_rag"
 
-OLLAMA_URL = "http://localhost:11434"
+
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
+
 EMBEDDING_MODEL = "nomic-embed-text:latest"
 LLM_MODEL = "llama3.2:3b"
+FALLBACK_LLM_MODEL = os.getenv(
+    "FALLBACK_LLM_MODEL",
+    "llama3.2:1b",
+)
+
+
+def post_with_retry(
+    url: str,
+    *,
+    json: dict,
+    timeout: float,
+    max_attempts: int = 3,
+) -> httpx.Response:
+    """Retry temporary Ollama failures with exponential backoff and jitter."""
+    for attempt in range(max_attempts):
+        try:
+            response = httpx.post(
+                url,
+                json=json,
+                timeout=timeout,
+            )
+
+            if response.status_code == 429 or response.status_code >= 500:
+                response.raise_for_status()
+
+            response.raise_for_status()
+            return response
+
+        except (
+            httpx.TimeoutException,
+            httpx.TransportError,
+            httpx.HTTPStatusError,
+        ) as exc:
+            retryable = isinstance(
+                exc, (httpx.TimeoutException, httpx.TransportError)
+            ) or (
+                isinstance(exc, httpx.HTTPStatusError)
+                and (exc.response.status_code == 429 or exc.response.status_code >= 500)
+            )
+
+            if not retryable or attempt == max_attempts - 1:
+                raise
+
+            delay = (2**attempt) + random.uniform(0, 1)
+            time.sleep(delay)
+
+    raise RuntimeError("Request failed after all retry attempts.")
+
 
 TOP_K = 3
 CHUNK_SIZE = 500
@@ -22,7 +75,7 @@ RELEVANCE_THRESHOLD = 0.80
 
 def generate_embeddings(texts: list[str]) -> list[list[float]]:
     """Generate text embeddings using Ollama."""
-    response = httpx.post(
+    response = post_with_retry(
         f"{OLLAMA_URL}/api/embed",
         json={
             "model": EMBEDDING_MODEL,
@@ -179,25 +232,52 @@ User question:
 
 Answer with all relevant policy instructions:
 """
-    response = httpx.post(
-        f"{OLLAMA_URL}/api/chat",
-        json={
-            "model": LLM_MODEL,
-            "messages": [
-                {
-                    "role": "user",
-                    "content": prompt,
-                }
-            ],
-            "stream": False,
-            "options": {"temperature": 0},
-        },
-        timeout=180.0,
-    )
+    try:
+        response = post_with_retry(
+            f"{OLLAMA_URL}/api/chat",
+            json={
+                "model": LLM_MODEL,
+                "messages": [
+                    {
+                        "role": "user",
+                        "content": prompt,
+                    }
+                ],
+                "stream": False,
+                "options": {"temperature": 0},
+            },
+            timeout=180.0,
+        )
 
-    response.raise_for_status()
+        generated_answer = response.json()["message"]["content"]
 
-    generated_answer = response.json()["message"]["content"]
+    except (
+        httpx.TimeoutException,
+        httpx.TransportError,
+        httpx.HTTPStatusError,
+    ) as exc:
+        print(
+            f"Primary model {LLM_MODEL} failed: {exc}. "
+            f"Trying fallback model {FALLBACK_LLM_MODEL}."
+        )
+
+        response = post_with_retry(
+            f"{OLLAMA_URL}/api/chat",
+            json={
+                "model": FALLBACK_LLM_MODEL,
+                "messages": [
+                    {
+                        "role": "user",
+                        "content": prompt,
+                    }
+                ],
+                "stream": False,
+                "options": {"temperature": 0},
+            },
+            timeout=180.0,
+        )
+
+        generated_answer = response.json()["message"]["content"]
 
     return (
         f"{generated_answer}\n\n"

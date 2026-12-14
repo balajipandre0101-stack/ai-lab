@@ -1,0 +1,7 @@
+Day 18 Docker Build Validation
+==============================
+IMAGE              ID             DISK USAGE   CONTENT SIZE   EXTRA
+ai-lab-rag:day18   f1853e1d4ce6        826MB          176MB
+Build status: SUCCESS
+Policy documents copied into image.
+ChromaDB will initialize automatically when required.

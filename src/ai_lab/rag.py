@@ -169,7 +169,16 @@ def ingest() -> None:
 def retrieve(query: str, k: int = TOP_K) -> list[dict]:
     """Retrieve relevant policy chunks with similarity distances."""
     client = chromadb.PersistentClient(path=str(DB_DIR))
-    collection = client.get_collection(name=COLLECTION_NAME)
+
+    collection = client.get_or_create_collection(
+        name=COLLECTION_NAME,
+        metadata={"description": "Day 12 policy RAG knowledge base"},
+    )
+
+    if collection.count() == 0:
+        print("RAG database is empty. Initializing from policy documents...")
+        ingest()
+        collection = client.get_collection(name=COLLECTION_NAME)
 
     query_embedding = generate_embeddings([query])
 

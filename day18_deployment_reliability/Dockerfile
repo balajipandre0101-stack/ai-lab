@@ -1,4 +1,3 @@
-
 FROM python:3.12-slim
 
 WORKDIR /app
@@ -9,7 +8,7 @@ RUN pip install --no-cache-dir -r requirements-docker.txt
 
 COPY src ./src
 COPY day18_deployment_reliability/app ./app
-COPY data/day12/rag_db ./data/day12/rag_db
+COPY data/day12/policies ./data/day12/policies
 
 ENV PYTHONPATH=/app/src
 ENV PYTHONUNBUFFERED=1

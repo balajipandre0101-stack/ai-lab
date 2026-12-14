@@ -1,0 +1,9 @@
+Day 18 Docker Deployment Validation
+===================================
+Container: ai-lab-rag-day18
+Image: ai-lab-rag:day18
+Health endpoint: HTTP 200
+Authenticated POST /ask: Successful
+Retrieved source: password_policy_chunk_1
+ChromaDB initialization: Successful
+Note: LLM answer quality limitation observed.

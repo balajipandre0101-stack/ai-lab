@@ -13,6 +13,7 @@ from pydantic import BaseModel, Field
 from ai_lab.rag import answer as rag_answer
 
 from .circuit_breaker import CircuitBreaker, CircuitBreakerOpen
+from .complaint_triage import create_complaint_recommendation
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -82,6 +83,27 @@ class AskResponse(BaseModel):
     answer: str
 
 
+class ComplaintRequest(BaseModel):
+    """Request model for complaint classification."""
+
+    description: str = Field(
+        min_length=5,
+        max_length=2000,
+        description="Description of the IT complaint",
+    )
+
+
+class ComplaintResponse(BaseModel):
+    """Response model containing complaint recommendations."""
+
+    simulation_label: str
+    category_recommendation: dict
+    priority_recommendation: dict
+    review_state: str
+    human_approval_required: bool
+    automatically_assigned: bool
+
+
 @app.get("/health")
 async def health():
     """Check whether the API service is running."""
@@ -132,4 +154,34 @@ async def ask(
         raise HTTPException(
             status_code=503,
             detail="AI service temporarily unavailable. Please try again.",
+        ) from exc
+
+
+@app.post("/classify-complaint", response_model=ComplaintResponse)
+async def classify_complaint(
+    request: ComplaintRequest,
+    http_request: Request,
+    x_api_key: str | None = Header(default=None),
+):
+    """Generate complaint recommendations requiring human review."""
+
+    verify_api_key(x_api_key)
+
+    client_ip = http_request.client.host if http_request.client else "unknown"
+    enforce_rate_limit(client_ip)
+
+    try:
+        result = await asyncio.to_thread(
+            create_complaint_recommendation,
+            request.description,
+        )
+
+        return ComplaintResponse(**result)
+
+    except Exception as exc:
+        logger.exception("Complaint classification failed")
+
+        raise HTTPException(
+            status_code=503,
+            detail="Complaint classification temporarily unavailable.",
         ) from exc
